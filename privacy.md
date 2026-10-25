@@ -6,7 +6,7 @@ title: Tellura Privacy Policy
 
 # Tellura Privacy Policy
 
-Last updated: October 15, 2026
+Last updated: October 25, 2026
 
 ## Who we are
 
@@ -16,11 +16,11 @@ Tellura is an audio guide app for walking around a city. If you have a question 
 
 ### Your account
 
-The first time you open Tellura, the app creates a guest account for you. It is a random id, not tied to your name, email or phone number. We use it to keep your settings, saved places, ratings and listened places on our server. After you sign in, your saved places, ratings and listened places come back when you reinstall the app or sign in on a new phone; what you did as a guest on that phone is added to your account. If you bought the unlock, signing in with Google keeps the purchase on your account across reinstalls and phones; as a guest, "Restore purchase" with the same Google Play account brings the purchase back, and once a purchase belongs to a signed-in account, sign in with that account to use it on another phone. You cannot use the app without it.
+The first time you open Tellura, the app creates a guest account for you. It is a random id, not tied to your name, email or phone number. We use it to keep your settings, saved places, ratings and listened places on our server. After you sign in, your saved places, ratings and listened places come back when you reinstall the app or sign in on a new phone; what you did as a guest on that phone is added to your account. If you bought the earlier one-time Tbilisi unlock, signing in with Google keeps the purchase on your account across reinstalls and phones; as a guest, "Restore purchase" with the same Google Play account brings the purchase back, and once a purchase belongs to a signed-in account, sign in with that account to use it on another phone. The walks you open with a purchase, the city you buy and the walks left to open are kept on your Tellura account. If you are a guest and reinstall the app without signing in, you lose them. You cannot use the app without it.
 
-### Sign in with Google
+### Signing in
 
-If you choose to sign in with Google (on iPhone, Apple sign-in will be added later), Google shares your email address and name with us, and we link them to your account. Signing in is optional: everything in the app works as a guest.
+If you choose to sign in with Google (on iPhone, Apple sign-in will be added later), Google shares your email address and name with us, and we link them to your account. If you choose to sign in with your email instead, we send a one-time sign-in code to that address and keep the address on your account; we use it only to sign you in. Signing in is optional: everything in the app works as a guest.
 
 ### Your settings and activity
 
@@ -54,7 +54,7 @@ When the app crashes or hits an error, it sends a report to Sentry so we can fix
 
 ### Purchases
 
-Tellura sells one in-app purchase, which unlocks all walks and the in-depth stories. Google Play processes the payment, and we never see your card details. We receive and store the purchase token, order id, product and time of the purchase, and use them only to unlock the content on your account. With a purchase, the app also sends Google Play a one-way hash of your Tellura account id, so the purchase stays tied to that account. When a purchase is refunded or charged back, we keep a record of it, without any link to your account, to stop the purchase from being used again. This record holds the purchase token, the order id, the time of the refund and the refund codes Google reports, and it stays after you delete your account. Everything else in this section is deleted with your account.
+Tellura sells in-app purchases: one walk or three walks to open as you choose, and a city purchase, which opens all walks of one city. They open the walks and the in-depth stories in them. The walks and the city you opened, and the walks left to open, are kept on your Tellura account; if a purchase is refunded, what it opened is closed again. Google Play processes the payment, and we never see your card details. We receive and store the purchase token, order id, product and time of the purchase, and use them only to unlock the content on your account. With a purchase, the app also sends Google Play a one-way hash of your Tellura account id, so the purchase stays tied to that account. When a purchase is refunded or charged back, we keep a record of it, without any link to your account, to stop the purchase from being used again. This record holds the purchase token, the order id, the time of the refund and the refund codes Google reports, and it stays after you delete your account. Everything else in this section is deleted with your account.
 
 ### Map
 
@@ -77,6 +77,7 @@ All data between the app and our servers travels encrypted (HTTPS).
 ## Services we use
 
 - **Supabase** stores your account and data and runs our server functions. [Privacy policy](https://supabase.com/privacy)
+- **Resend** delivers the sign-in code email if you sign in with your email. [Privacy policy](https://resend.com/legal/privacy-policy)
 - **Mapbox** provides map images and walking routes. [Privacy policy](https://www.mapbox.com/legal/privacy)
 - **Sentry** receives crash reports. [Privacy policy](https://sentry.io/privacy/)
 - **Your phone's speech recognizer** (Google on most Android phones, Apple on iPhone) turns speech into text for voice commands. [Google privacy policy](https://policies.google.com/privacy), [Apple privacy policy](https://www.apple.com/legal/privacy/)
