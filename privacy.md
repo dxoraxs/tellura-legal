@@ -6,11 +6,11 @@ title: Tellura Privacy Policy
 
 # Tellura Privacy Policy
 
-Last updated: October 25, 2026
+Last updated: November 15, 2026
 
 ## Who we are
 
-Tellura is an audio guide app for walking around a city. If you have a question about your data, write to vlntn.nzrnko@gmail.com.
+Tellura is an audio guide app for walking around a city. It is made by an independent developer based in Georgia, who is responsible for your data. If you have a question about your data, write to vlntn.nzrnko@gmail.com.
 
 ## What we collect
 
@@ -46,6 +46,8 @@ The app then sends the recognized text, the language and the recognizer's confid
 
 The app records what happens in it so we can see what works: for example, that the app was opened, a place was opened, a story was played and how much of it was heard, a walk was started or finished. Each event carries your account id, a random id for the current app session, the app version, the interface and narration language, and the country code from your phone's region setting (for example "GE"). The country code comes from your phone's settings, not from your location or IP address.
 
+On the first launch after installing from Google Play, the app also reads the install link once and records the campaign tags in it, if there are any: the source (`utm_source`), the campaign (`utm_campaign`) and the city the link was made for. They tell us which link or video brought people to the app. Nothing else from the link is kept.
+
 These events never contain your email, your name, your location, anything you said, or what you typed. They are stored on our server and deleted with your account.
 
 ### Crash reports
@@ -62,7 +64,7 @@ To draw the map, the app downloads map images from Mapbox. Like any website, Map
 
 ### On your phone only
 
-Downloaded walks and audio, and some app settings, are kept on your phone and are not sent anywhere.
+Downloaded walks and audio, the topics you marked as not interesting, and some app settings are kept on your phone and are not sent anywhere.
 
 ## What we do not do
 
@@ -83,17 +85,35 @@ All data between the app and our servers travels encrypted (HTTPS).
 - **Your phone's speech recognizer** (Google on most Android phones, Apple on iPhone) turns speech into text for voice commands. [Google privacy policy](https://policies.google.com/privacy), [Apple privacy policy](https://www.apple.com/legal/privacy/)
 - **Google** signs you in if you choose Google sign-in, and shows the in-app rating prompt from Google Play. [Privacy policy](https://policies.google.com/privacy)
 
+## Where your data is kept and sent
+
+Our server (Supabase) and everything it stores are in the European Union, in Frankfurt, Germany.
+
+Three services we use are in the USA, where personal data is protected less than in Georgia and the EU:
+
+- **Sentry** receives crash reports.
+- **Resend** sends the sign-in code email, if you sign in with your email.
+- **Mapbox** draws the map and builds walking routes: it receives your position when you ask for a route, and sees your IP address when the map loads.
+
+The first screen of the app says this, and choosing a language there is your consent to these transfers. The app cannot work without them, so to withdraw your consent, delete your account and the app. Google, which signs you in with Google and processes Google Play purchases, works under its own privacy policy.
+
 ## How long we keep data
 
-We keep your account and everything linked to it until you delete the account. Crash reports are kept by Sentry for up to 90 days.
+We keep your account and everything linked to it until you delete the account. Crash reports are kept by Sentry for up to 90 days. The record of a refunded purchase is kept as long as it is needed to stop that purchase from being used again.
 
 ## Deleting your account
 
 You can delete your account and all data linked to it in the app at any time. See [how to delete your account](delete-account).
 
+## Your rights
+
+You can ask what data we hold about you, ask us to correct it, or delete it. Deleting the account in the app removes it; for anything else, write to vlntn.nzrnko@gmail.com and we will answer within 30 days. You can also complain to the data protection authority of your country; in Georgia this is the State Audit Office.
+
+If your data leaks in a way that may harm you, we will tell the authority and you within the time the law sets.
+
 ## Children
 
-Tellura is not made for children under 13, and we do not knowingly collect data from them.
+Tellura is made for adults, people 18 and older. We do not knowingly collect data from children. If we learn that an account belongs to a child, we delete it.
 
 ## Changes
 
