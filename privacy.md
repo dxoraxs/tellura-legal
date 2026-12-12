@@ -6,7 +6,7 @@ title: Tellura Privacy Policy
 
 # Tellura Privacy Policy
 
-Last updated: November 15, 2026
+Last updated: December 13, 2026
 
 ## Who we are
 
@@ -16,7 +16,7 @@ Tellura is an audio guide app for walking around a city. It is made by an indepe
 
 ### Your account
 
-The first time you open Tellura, the app creates a guest account for you. It is a random id, not tied to your name, email or phone number. We use it to keep your settings, saved places, ratings and listened places on our server. After you sign in, your saved places, ratings and listened places come back when you reinstall the app or sign in on a new phone; what you did as a guest on that phone is added to your account. If you bought the earlier one-time Tbilisi unlock, signing in with Google keeps the purchase on your account across reinstalls and phones; as a guest, "Restore purchase" with the same Google Play account brings the purchase back, and once a purchase belongs to a signed-in account, sign in with that account to use it on another phone. The walks you open with a purchase, the city you buy and the walks left to open are kept on your Tellura account. If you are a guest and reinstall the app without signing in, you lose them. You cannot use the app without it.
+The first time you open Tellura, the app creates a guest account for you. It is a random id, not tied to your name, email or phone number. We use it to keep your settings, saved places, ratings and listened places on our server. After you sign in, your saved places, ratings and listened places come back when you reinstall the app or sign in on a new phone; what you did as a guest on that phone is added to your account. If you bought the earlier one-time Tbilisi unlock, signing in with Google keeps the purchase on your account across reinstalls and phones; as a guest, "Restore purchase" with the same Google Play account brings the purchase back, and once a purchase belongs to a signed-in account, sign in with that account to use it on another phone. The full stories you open, the number of full stories you have left, the city you buy and the walks you bought earlier are kept on your Tellura account. If you are a guest and reinstall the app without signing in, you lose them. You cannot use the app without it.
 
 ### Signing in
 
@@ -35,6 +35,8 @@ If you send feedback from the app, we store your message, the topics you picked,
 Tellura asks for your location to show where you are on the map and which places are near you. This happens on your phone.
 
 Your location leaves the phone only when you ask for walking directions to a place. Then the app sends your current position and the place to our server, which asks Mapbox for a walking route and returns it. We do not store your position. Location is optional: if you do not allow it, the app still works, without the "you are here" dot and directions from where you stand.
+
+If you use My Places, Tellura keeps your saved names, icons and coordinates on this device until you sign in. At sign-in, the app adds those places to your profile so you can open them on other devices. You can delete individual places in the app. Deleting the account also deletes its places from our server.
 
 ### Voice commands
 
@@ -56,7 +58,7 @@ When the app crashes or hits an error, it sends a report to Sentry so we can fix
 
 ### Purchases
 
-Tellura sells in-app purchases: one walk or three walks to open as you choose, and a city purchase, which opens all walks of one city. They open the walks and the in-depth stories in them. The walks and the city you opened, and the walks left to open, are kept on your Tellura account; if a purchase is refunded, what it opened is closed again. Google Play processes the payment, and we never see your card details. We receive and store the purchase token, order id, product and time of the purchase, and use them only to unlock the content on your account. With a purchase, the app also sends Google Play a one-way hash of your Tellura account id, so the purchase stays tied to that account. When a purchase is refunded or charged back, we keep a record of it, without any link to your account, to stop the purchase from being used again. This record holds the purchase token, the order id, the time of the refund and the refund codes Google reports, and it stays after you delete your account. Everything else in this section is deleted with your account.
+Tellura sells one-time in-app purchases: a city purchase, which opens every full story of one city, and a pack of 12 full stories, which you open one at a time or a whole walk at once, in any city. The previous version of Tellura still offers one-walk and three-walk passes. Walks and cities bought earlier stay open. The places whose full story you opened, the number of full stories you have left, and the cities and walks you bought are kept on your Tellura account; if a purchase is refunded, what it opened is closed again. Google Play processes the payment, and we never see your card details. We receive and store the purchase token, order id, product and time of the purchase, and use them only to unlock the content on your account. With a purchase, the app also sends Google Play a one-way hash of your Tellura account id, so the purchase stays tied to that account. When a purchase is refunded or charged back, we keep a record of it, without any link to your account, to stop the purchase from being used again. This record holds the purchase token, the order id, the time of the refund and the refund codes Google reports, and it stays after you delete your account. Everything else in this section is deleted with your account.
 
 ### Map
 
@@ -72,7 +74,7 @@ Downloaded walks and audio, the topics you marked as not interesting, and some a
 - We do not show ads and do not share your data with advertisers.
 - We do not track you across other apps or websites.
 - We do not record or store your voice.
-- We do not store your location, and usage statistics never contain it.
+- We do not store your live location. Usage statistics never contain location or saved place data.
 
 All data between the app and our servers travels encrypted (HTTPS).
 
