@@ -26,7 +26,7 @@ Your account and everything linked to it on our server:
 
 - your email and name, if you signed in
 - your settings and interests
-- saved places, places you listened to and your progress
+- saved places, My Places, places you listened to and your progress
 - your ratings of places and walks
 - feedback you sent
 - usage statistics recorded for your account

@@ -6,7 +6,7 @@ title: Tellura Privacy Policy
 
 # Tellura Privacy Policy
 
-Last updated: December 13, 2026
+Last updated: December 24, 2026
 
 ## Who we are
 
@@ -34,9 +34,32 @@ If you send feedback from the app, we store your message, the topics you picked,
 
 Tellura asks for your location to show where you are on the map and which places are near you. This happens on your phone.
 
-Your location leaves the phone only when you ask for walking directions to a place. Then the app sends your current position and the place to our server, which asks Mapbox for a walking route and returns it. We do not store your position. Location is optional: if you do not allow it, the app still works, without the "you are here" dot and directions from where you stand.
+Your location leaves the phone in two cases:
+
+- **A walking route**: to a place, through the stops of a walk or in the navigator. The app sends your current position and the points of the route to our server, which asks Mapbox for the walking route and returns it.
+- **The guide**: when you ask it something. The app sends your start point, and the finish if you chose one, to our server, which picks the places around it. See "The guide" below for what goes further.
+
+We do not store your position. Location is optional: if you do not allow it, the app still works, without the "you are here" dot and directions from where you stand.
 
 If you use My Places, Tellura keeps your saved names, icons and coordinates on this device until you sign in. At sign-in, the app adds those places to your profile so you can open them on other devices. You can delete individual places in the app. Deleting the account also deletes its places from our server.
+
+### The guide
+
+The guide is optional and works after you sign in. You can speak to it or tap its answers; speech becomes text on your phone, as described in "Voice commands".
+
+When you ask the guide, the app sends our server your words, your answers earlier in this conversation, the app language, the local time, your start point and finish, and the names, icons and coordinates of your places from My Places. The server adds your interests and the places of the city around you and asks **Google Gemini**, an AI model, for an answer. Google receives:
+
+- your words and the conversation so far;
+- your interests, the app language and the local time;
+- the names and icons of your places from My Places, without their coordinates;
+- the list of city places around you with their distance and direction from you. Your exact coordinates are not sent, but this list shows roughly where you are;
+- the weather forecast.
+
+Google does not receive your name, email or account id from us. Google does not use these requests to improve its products and keeps them for a limited time to detect abuse. Do not tell the guide, or put into the name of a place, anything you want to keep private.
+
+To answer with the weather in mind, our server asks **WeatherAPI.com** for the forecast. It sends only a fixed point in central Tbilisi, without your device coordinates, and nothing about you.
+
+We do not store the conversation. To keep the daily limit, we count requests by your account id and by a one-way hash of your IP address; these counters are deleted within a few days.
 
 ### Voice commands
 
@@ -83,6 +106,8 @@ All data between the app and our servers travels encrypted (HTTPS).
 - **Supabase** stores your account and data and runs our server functions. [Privacy policy](https://supabase.com/privacy)
 - **Resend** delivers the sign-in code email if you sign in with your email. [Privacy policy](https://resend.com/legal/privacy-policy)
 - **Mapbox** provides map images and walking routes. [Privacy policy](https://www.mapbox.com/legal/privacy)
+- **Google Gemini** answers the guide's requests. [Privacy policy](https://policies.google.com/privacy), [terms](https://ai.google.dev/gemini-api/terms)
+- **WeatherAPI.com** provides the weather forecast for the guide. [Privacy policy](https://www.weatherapi.com/privacy.aspx)
 - **Sentry** receives crash reports. [Privacy policy](https://sentry.io/privacy/)
 - **Your phone's speech recognizer** (Google on most Android phones, Apple on iPhone) turns speech into text for voice commands. [Google privacy policy](https://policies.google.com/privacy), [Apple privacy policy](https://www.apple.com/legal/privacy/)
 - **Google** signs you in if you choose Google sign-in, and shows the in-app rating prompt from Google Play. [Privacy policy](https://policies.google.com/privacy)
@@ -91,17 +116,20 @@ All data between the app and our servers travels encrypted (HTTPS).
 
 Our server (Supabase) and everything it stores are in the European Union, in Frankfurt, Germany.
 
-Three services we use are in the USA, where personal data is protected less than in Georgia and the EU:
+Four services we use are in the USA, where personal data is protected less than in Georgia and the EU:
 
 - **Sentry** receives crash reports.
 - **Resend** sends the sign-in code email, if you sign in with your email.
 - **Mapbox** draws the map and builds walking routes: it receives your position when you ask for a route, and sees your IP address when the map loads.
+- **Google Gemini** answers the guide: it receives what is listed in "The guide", only when you ask the guide.
+
+The weather service, WeatherAPI.com, is in the United Kingdom and receives no data about you.
 
 The first screen of the app says this, and choosing a language there is your consent to these transfers. The app cannot work without them, so to withdraw your consent, delete your account and the app. Google, which signs you in with Google and processes Google Play purchases, works under its own privacy policy.
 
 ## How long we keep data
 
-We keep your account and everything linked to it until you delete the account. Crash reports are kept by Sentry for up to 90 days. The record of a refunded purchase is kept as long as it is needed to stop that purchase from being used again.
+We keep your account and everything linked to it until you delete the account. Crash reports are kept by Sentry for up to 90 days. The counters of the guide's daily limit are kept for a few days. The record of a refunded purchase is kept as long as it is needed to stop that purchase from being used again.
 
 ## Deleting your account
 
