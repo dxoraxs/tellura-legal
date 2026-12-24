@@ -18,7 +18,7 @@ Hesabınız dərhal silinir və tətbiq yeni, boş qonaq hesabı ilə yenidən b
 
 ## Tətbiq olmadan
 
-Tətbiq artıq sizdə yoxdursa və Google ilə daxil olmusunuzsa, daxil olduğunuz e-poçt ünvanından vlntn.nzrnko@gmail.com ünvanına "Tellura hesabımı silin" mövzulu məktub yazın. Hesabı 30 gün ərzində siləcəyik və bu edildikdə cavab yazacağıq.
+Tətbiq artıq sizdə yoxdursa və Google ilə daxil olmusunuzsa, daxil olduğunuz e-poçt ünvanından vlntn.nzrnko@gmail.com ünvanına "Tellura hesabımı silin" mövzulu məktub yazın. Hesabı 30 gün ərzində siləcəyik və bunu etdikdən sonra sizə cavab yazacağıq.
 
 Qonaq hesabı (heç vaxt daxil olmamısınızsa) adınıza və ya e-poçtunuza bağlı deyil, buna görə tətbiq olmadan hansı qonaq hesabının sizin olduğunu müəyyən edə bilmirik.
 

@@ -14,7 +14,7 @@ title: Usuwanie konta Tellura
 2. Przewiń na sam dół i stuknij **Usuń konto i dane**.
 3. Stuknij **Usuń**, aby potwierdzić.
 
-Twoje konto zostaje od razu usunięte, a aplikacja zaczyna od nowa z nowym, pustym kontem gościa.
+Twoje konto zostaje od razu usunięte, a aplikacja uruchamia się od początku z nowym, pustym kontem gościa.
 
 ## Bez aplikacji
 

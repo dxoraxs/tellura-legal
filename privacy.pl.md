@@ -18,11 +18,11 @@ Tellura to aplikacja z audioprzewodnikiem do spacerów po mieście. Tworzy ją n
 
 ### Twoje konto
 
-Przy pierwszym otwarciu Tellura aplikacja tworzy dla ciebie konto gościa. To losowy identyfikator, niepowiązany z twoim imieniem i nazwiskiem, adresem e-mail ani numerem telefonu. Używamy go, aby przechowywać na naszym serwerze twoje ustawienia, zapisane miejsca, oceny i odsłuchane miejsca. Po zalogowaniu zapisane miejsca, oceny i odsłuchane miejsca wracają, gdy ponownie zainstalujesz aplikację lub zalogujesz się na nowym telefonie; to, co robisz na tym telefonie jako gość, zostaje dodane do twojego konta. W przypadku wcześniejszego jednorazowego odblokowania Tbilisi: logowanie przez Google zachowuje ten zakup na twoim koncie mimo ponownych instalacji i zmiany telefonu; u gościa „Przywróć zakup” z tym samym kontem Google Play przywraca zakup, a gdy zakup należy już do zalogowanego konta, zaloguj się na to konto, aby korzystać z niego na innym telefonie. Otwarte przez ciebie pełne opowieści, liczba pełnych opowieści, które ci zostały, kupione miasto i kupione wcześniej spacery są przechowywane na twoim koncie Tellura. Jeśli korzystasz z konta gościa i zainstalujesz aplikację ponownie bez logowania, stracisz je. Bez tego konta nie można korzystać z aplikacji.
+Przy pierwszym otwarciu Tellura aplikacja tworzy dla ciebie konto gościa. To losowy identyfikator, niepowiązany z twoim imieniem i nazwiskiem, adresem e-mail ani numerem telefonu. Używamy go, aby przechowywać na naszym serwerze twoje ustawienia, zapisane miejsca, oceny i odsłuchane miejsca. Po zalogowaniu zapisane miejsca, oceny i odsłuchane miejsca wracają, gdy ponownie zainstalujesz aplikację lub zalogujesz się na nowym telefonie; to, co udało ci się zrobić na tym telefonie jako gość, zostaje dodane do twojego konta. W przypadku wcześniejszego jednorazowego odblokowania Tbilisi: logowanie przez Google zachowuje ten zakup na twoim koncie mimo ponownych instalacji i zmiany telefonu; na koncie gościa „Przywróć zakup” z tym samym kontem Google Play przywraca zakup, a gdy zakup należy już do zalogowanego konta, zaloguj się na to konto, aby korzystać z niego na innym telefonie. Otwarte przez ciebie pełne opowieści, liczba pełnych opowieści, które ci zostały, kupione miasto i kupione wcześniej spacery są przechowywane na twoim koncie Tellura. Jeśli korzystasz z konta gościa i zainstalujesz aplikację ponownie bez logowania, stracisz je. Bez tego konta nie można korzystać z aplikacji.
 
 ### Logowanie
 
-Jeśli wybierzesz logowanie przez Google (na iPhonie logowanie przez Apple zostanie dodane później), Google przekazuje nam twój adres e-mail oraz imię i nazwisko, a my łączymy je z twoim kontem. Jeśli zamiast tego wybierzesz logowanie adresem e-mail, wyślemy na ten adres jednorazowy kod logowania i zachowamy adres na twoim koncie; używamy go tylko do logowania. Logowanie jest dobrowolne: wszystko w aplikacji działa także u gościa.
+Jeśli wybierzesz logowanie przez Google (na iPhonie logowanie przez Apple zostanie dodane później), Google przekazuje nam twój adres e-mail oraz imię i nazwisko, a my łączymy je z twoim kontem. Jeśli zamiast tego wybierzesz logowanie adresem e-mail, wyślemy na ten adres jednorazowy kod logowania i zachowamy adres na twoim koncie; używamy go tylko do logowania. Logowanie jest dobrowolne: wszystko w aplikacji działa także na koncie gościa.
 
 ### Twoje ustawienia i aktywność
 
@@ -49,11 +49,11 @@ Jeśli korzystasz z funkcji Moje miejsca, Tellura przechowuje zapisane nazwy, ik
 
 Przewodnik jest dobrowolny i działa po zalogowaniu. Możesz do niego mówić albo stukać w proponowane przez niego odpowiedzi; mowa jest zamieniana na tekst na twoim telefonie, jak opisano w części „Polecenia głosowe”.
 
-Gdy pytasz przewodnika, aplikacja wysyła na nasz serwer twoje słowa, twoje wcześniejsze odpowiedzi w tej rozmowie, język aplikacji, czas lokalny, punkt startowy i metę oraz nazwy, ikony i współrzędne twoich miejsc z Moich miejsc. Serwer dodaje twoje zainteresowania i miejsca w mieście wokół ciebie, a następnie prosi o odpowiedź **Google Gemini**, model sztucznej inteligencji. Google otrzymuje:
+Gdy pytasz przewodnika, aplikacja wysyła na nasz serwer twoje słowa, twoje wcześniejsze odpowiedzi w tej rozmowie, język aplikacji, czas lokalny, punkt startowy i metę oraz nazwy, ikony i współrzędne twoich miejsc z sekcji Moje miejsca. Serwer dodaje twoje zainteresowania i miejsca w mieście wokół ciebie, a następnie prosi o odpowiedź **Google Gemini**, model sztucznej inteligencji. Google otrzymuje:
 
 - twoje słowa i dotychczasową rozmowę;
 - twoje zainteresowania, język aplikacji i czas lokalny;
-- nazwy i ikony twoich miejsc z Moich miejsc, bez ich współrzędnych;
+- nazwy i ikony twoich miejsc z sekcji Moje miejsca, bez ich współrzędnych;
 - listę miejsc w mieście wokół ciebie wraz z odległością i kierunkiem od ciebie. Twoje dokładne współrzędne nie są wysyłane, ale ta lista pokazuje w przybliżeniu, gdzie jesteś;
 - prognozę pogody.
 
@@ -83,7 +83,7 @@ Gdy aplikacja ulega awarii lub napotyka błąd, wysyła raport do Sentry, żeby�
 
 ### Zakupy
 
-Tellura sprzedaje jednorazowe zakupy w aplikacji: zakup miasta, który otwiera wszystkie pełne opowieści jednego miasta, oraz pakiet 12 pełnych opowieści, które otwierasz pojedynczo albo od razu dla całego spaceru, w dowolnym mieście. Poprzednia wersja Tellura nadal oferuje karnety na jeden i na trzy spacery. Kupione wcześniej spacery i miasta pozostają otwarte. Miejsca, których pełną opowieść otwierasz, liczba pełnych opowieści, które ci zostały, oraz kupione miasta i spacery są przechowywane na twoim koncie Tellura; jeśli za zakup zostaną zwrócone pieniądze, to, co otworzył, zostaje ponownie zamknięte. Płatność obsługuje Google Play, a my nigdy nie widzimy danych twojej karty. Otrzymujemy i przechowujemy token zakupu, identyfikator zamówienia, produkt i czas zakupu i używamy ich tylko do odblokowania treści na twoim koncie. Przy zakupie aplikacja wysyła też do Google Play jednokierunkowy skrót (hash) identyfikatora twojego konta Tellura, aby zakup pozostał przypisany do tego konta. Gdy zakup zostaje zwrócony lub obciążenie cofnięte, przechowujemy zapis o tym, bez żadnego powiązania z twoim kontem, aby nie można było ponownie użyć tego zakupu. Zapis ten zawiera token zakupu, identyfikator zamówienia, czas zwrotu i kody zwrotu przekazane przez Google i pozostaje po usunięciu twojego konta. Wszystko inne z tej części jest usuwane razem z twoim kontem.
+Tellura sprzedaje jednorazowe zakupy w aplikacji: zakup miasta, który otwiera wszystkie pełne opowieści jednego miasta, oraz pakiet 12 pełnych opowieści, które otwierasz pojedynczo albo od razu dla całego spaceru, w dowolnym mieście. Poprzednia wersja Tellura nadal oferuje karnety na jeden i na trzy spacery. Kupione wcześniej spacery i miasta pozostają otwarte. Miejsca z otwartą przez ciebie pełną opowieścią, liczba pełnych opowieści, które ci zostały, oraz kupione miasta i spacery są przechowywane na twoim koncie Tellura; jeśli za zakup zostaną zwrócone pieniądze, to, co otworzył, zostaje ponownie zamknięte. Płatność obsługuje Google Play, a my nigdy nie widzimy danych twojej karty. Otrzymujemy i przechowujemy token zakupu, identyfikator zamówienia, produkt i czas zakupu i używamy ich tylko do odblokowania treści na twoim koncie. Przy zakupie aplikacja wysyła też do Google Play jednokierunkowy skrót (hash) identyfikatora twojego konta Tellura, aby zakup pozostał przypisany do tego konta. Gdy zakup zostaje zwrócony lub obciążenie cofnięte, przechowujemy zapis o tym, bez żadnego powiązania z twoim kontem, aby nie można było ponownie użyć tego zakupu. Zapis ten zawiera token zakupu, identyfikator zamówienia, czas zwrotu i kody zwrotu przekazane przez Google i pozostaje po usunięciu twojego konta. Wszystko inne z tej części jest usuwane razem z twoim kontem.
 
 ### Mapa
 
@@ -123,7 +123,7 @@ Cztery usługi, z których korzystamy, działają w USA, gdzie dane osobowe są 
 - **Sentry** otrzymuje raporty o awariach.
 - **Resend** wysyła e-mail z kodem logowania, jeśli logujesz się adresem e-mail.
 - **Mapbox** rysuje mapę i wyznacza trasy piesze: otrzymuje twoją pozycję, gdy prosisz o trasę, i widzi twój adres IP, gdy ładuje się mapa.
-- **Google Gemini** odpowiada za przewodnika: otrzymuje to, co wymieniono w części „Przewodnik”, i tylko wtedy, gdy pytasz przewodnika.
+- **Google Gemini** udziela odpowiedzi w przewodniku: otrzymuje to, co wymieniono w części „Przewodnik”, i tylko wtedy, gdy pytasz przewodnika.
 
 Serwis pogodowy WeatherAPI.com działa w Wielkiej Brytanii i nie otrzymuje żadnych danych o tobie.
 
@@ -139,7 +139,7 @@ Konto i wszystkie powiązane z nim dane możesz w każdej chwili usunąć w apli
 
 ## Twoje prawa
 
-Możesz zapytać, jakie dane o tobie przechowujemy, poprosić nas o ich poprawienie albo je usunąć. Usunięcie konta w aplikacji usuwa te dane; w każdej innej sprawie napisz na vlntn.nzrnko@gmail.com, a odpowiemy w ciągu 30 dni. Możesz też złożyć skargę do organu ochrony danych osobowych w swoim kraju; w Gruzji jest to Państwowy Urząd Audytu (State Audit Office).
+Możesz zapytać, jakie dane o tobie przechowujemy, poprosić nas o ich poprawienie lub usunięcie. Usunięcie konta w aplikacji usuwa te dane; w każdej innej sprawie napisz na vlntn.nzrnko@gmail.com, a odpowiemy w ciągu 30 dni. Możesz też złożyć skargę do organu ochrony danych osobowych w swoim kraju; w Gruzji jest to Państwowy Urząd Audytu (State Audit Office).
 
 Jeśli twoje dane wyciekną w sposób, który może ci zaszkodzić, powiadomimy organ i ciebie w terminie określonym przez prawo.
 

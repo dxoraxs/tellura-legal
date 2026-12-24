@@ -18,7 +18,7 @@ Tellura, şehirde yürürken kullanabileceğiniz bir sesli rehber uygulamasıdı
 
 ### Hesabınız
 
-Tellura'yı ilk açtığınızda uygulama sizin için bir misafir hesabı oluşturur. Bu, adınıza, e-postanıza veya telefon numaranıza bağlı olmayan rastgele bir kimliktir. Onu ayarlarınızı, kaydettiğiniz yerleri, puanlarınızı ve dinlediğiniz yerleri sunucumuzda saklamak için kullanırız. Giriş yaptıktan sonra, uygulamayı yeniden yüklediğinizde veya yeni bir telefonda giriş yaptığınızda kaydettiğiniz yerler, puanlarınız ve dinlediğiniz yerler geri gelir; o telefonda misafirken yaptıklarınız hesabınıza eklenir. Daha önceki tek seferlik Tiflis kilit açma satın alımını yaptıysanız, Google ile giriş yapmak satın alımı yeniden yüklemelerde ve telefon değişikliklerinde hesabınızda tutar; misafirken, aynı Google Play hesabıyla "Geri yükle" satın alımı geri getirir; satın alım giriş yapılmış bir hesaba ait olduktan sonra, onu başka bir telefonda kullanmak için o hesapla giriş yapın. Açtığınız tam hikâyeler, kalan tam hikâye sayınız, satın aldığınız şehir ve daha önce satın aldığınız yürüyüşler Tellura hesabınızda tutulur. Misafirseniz ve giriş yapmadan uygulamayı yeniden yüklerseniz bunları kaybedersiniz. Uygulamayı bu hesap olmadan kullanamazsınız.
+Tellura'yı ilk açtığınızda uygulama sizin için bir misafir hesabı oluşturur. Bu, adınıza, e-postanıza veya telefon numaranıza bağlı olmayan rastgele bir kimliktir. Onu ayarlarınızı, kaydettiğiniz yerleri, puanlarınızı ve dinlediğiniz yerleri sunucumuzda saklamak için kullanırız. Giriş yaptıktan sonra, uygulamayı yeniden yüklediğinizde veya yeni bir telefonda giriş yaptığınızda kaydettiğiniz yerler, puanlarınız ve dinlediğiniz yerler geri gelir; o telefonda misafirken yaptıklarınız hesabınıza eklenir. Daha önceki tek seferlik Tiflis kilit açma satın alımını yaptıysanız, Google ile giriş yapmak satın alımı yeniden yüklemelerde ve telefon değişikliklerinde hesabınızda tutar; misafirken, aynı Google Play hesabıyla "Geri yükle" seçeneği satın alımı geri getirir; satın alım giriş yapılmış bir hesaba ait olduktan sonra, onu başka bir telefonda kullanmak için o hesapla giriş yapın. Açtığınız tam hikâyeler, kalan tam hikâye sayınız, satın aldığınız şehir ve daha önce satın aldığınız yürüyüşler Tellura hesabınızda tutulur. Misafirseniz ve giriş yapmadan uygulamayı yeniden yüklerseniz bunları kaybedersiniz. Uygulamayı bu hesap olmadan kullanamazsınız.
 
 ### Giriş yapma
 
@@ -73,7 +73,7 @@ Ardından uygulama tanınan metni, dili ve tanıyıcının güven değerini sunu
 
 Uygulama, neyin işe yaradığını görebilmemiz için içinde olup bitenleri kaydeder: örneğin uygulamanın açıldığını, bir yerin açıldığını, bir hikâyenin oynatıldığını ve ne kadarının dinlendiğini, bir yürüyüşün başlatıldığını veya tamamlandığını. Her olay hesap kimliğinizi, o anki uygulama oturumuna ait rastgele bir kimliği, uygulama sürümünü, arayüz ve anlatım dilini ve telefonunuzun bölge ayarındaki ülke kodunu (örneğin "GE") taşır. Ülke kodu konumunuzdan veya IP adresinizden değil, telefonunuzun ayarlarından gelir.
 
-Google Play'den yükledikten sonraki ilk açılışta uygulama, yükleme bağlantısını da bir kez okur ve varsa içindeki kampanya etiketlerini kaydeder: kaynak (`utm_source`), kampanya (`utm_campaign`) ve bağlantının hangi şehir için oluşturulduğu. Bunlar insanları uygulamaya hangi bağlantının veya videonun getirdiğini gösterir. Bağlantıdan başka hiçbir şey saklanmaz.
+Google Play'den yükledikten sonraki ilk açılışta uygulama, yükleme bağlantısını da bir kez okur ve varsa içindeki kampanya etiketlerini kaydeder: kaynak (`utm_source`), kampanya (`utm_campaign`) ve bağlantının hangi şehir için oluşturulduğu. Bunlar insanları uygulamaya hangi bağlantının veya videonun getirdiğini gösterir. Bağlantıdaki diğer hiçbir bilgi saklanmaz.
 
 Bu olaylar e-postanızı, adınızı, konumunuzu, söylediğiniz hiçbir şeyi veya yazdıklarınızı asla içermez. Sunucumuzda saklanır ve hesabınızla birlikte silinir.
 
@@ -83,7 +83,7 @@ Uygulama çöktüğünde veya bir hatayla karşılaştığında, düzeltebilmemi
 
 ### Satın alımlar
 
-Tellura uygulama içinde tek seferlik satın alımlar sunar: bir şehrin tüm tam hikâyelerini açan şehir satın alımı ve 12 tam hikâyelik bir paket; paketteki hikâyeleri herhangi bir şehirde tek tek veya bir yürüyüşün tamamını birden açarak kullanırsınız. Tellura'nın önceki sürümü hâlâ bir yürüyüşlük ve üç yürüyüşlük geçişler sunmaktadır. Daha önce satın alınan yürüyüşler ve şehirler açık kalır. Tam hikâyesini açtığınız yerler, kalan tam hikâye sayınız ve satın aldığınız şehirler ile yürüyüşler Tellura hesabınızda tutulur; bir satın alım iade edilirse, onun açtığı içerik yeniden kapatılır. Ödemeyi Google Play işler ve kart bilgilerinizi hiçbir zaman görmeyiz. Satın alma jetonunu, sipariş kimliğini, ürünü ve satın alma zamanını alıp saklarız ve bunları yalnızca hesabınızda içeriğin kilidini açmak için kullanırız. Uygulama bir satın alımla birlikte Google Play'e Tellura hesap kimliğinizin tek yönlü özetini (hash) de gönderir, böylece satın alım o hesaba bağlı kalır. Bir satın alım iade edildiğinde veya ters ibraz yapıldığında, satın alımın yeniden kullanılmasını önlemek için hesabınızla hiçbir bağlantısı olmayan bir kaydını tutarız. Bu kayıtta satın alma jetonu, sipariş kimliği, iade zamanı ve Google'ın bildirdiği iade kodları bulunur; hesabınızı sildikten sonra da kalır. Bu bölümdeki diğer her şey hesabınızla birlikte silinir.
+Tellura uygulama içinde tek seferlik satın alımlar sunar: bir şehrin tüm tam hikâyelerini açan şehir satın alımı ve 12 tam hikâyelik bir paket; paketteki hikâyeleri herhangi bir şehirde tek tek veya bir yürüyüşün tamamını birden açarak kullanırsınız. Tellura'nın önceki sürümü hâlâ bir yürüyüşlük ve üç yürüyüşlük geçişler sunmaktadır. Daha önce satın alınan yürüyüşler ve şehirler açık kalır. Tam hikâyesini açtığınız yerler, kalan tam hikâye sayınız ve satın aldığınız şehirler ile yürüyüşler Tellura hesabınızda tutulur; bir satın alım iade edilirse, onun açtığı içerik yeniden kapatılır. Ödemeyi Google Play işler; biz kart bilgilerinizi hiçbir zaman görmeyiz. Satın alma jetonunu, sipariş kimliğini, ürünü ve satın alma zamanını alıp saklarız ve bunları yalnızca hesabınızda içeriğin kilidini açmak için kullanırız. Uygulama bir satın alımla birlikte Google Play'e Tellura hesap kimliğinizin tek yönlü özetini (hash) de gönderir, böylece satın alım o hesaba bağlı kalır. Bir satın alım iade edildiğinde veya ters ibraz yapıldığında, satın alımın yeniden kullanılmasını önlemek için hesabınızla hiçbir bağlantısı olmayan bir kaydını tutarız. Bu kayıtta satın alma jetonu, sipariş kimliği, iade zamanı ve Google'ın bildirdiği iade kodları bulunur; hesabınızı sildikten sonra da kalır. Bu bölümdeki diğer her şey hesabınızla birlikte silinir.
 
 ### Harita
 
@@ -127,7 +127,7 @@ Kullandığımız hizmetlerden dördü ABD'dedir; orada kişisel veriler Gürcis
 
 Hava durumu hizmeti WeatherAPI.com Birleşik Krallık'tadır ve sizinle ilgili hiçbir veri almaz.
 
-Uygulamanın ilk ekranı bunu belirtir ve orada bir dil seçtikten sonra **Devam**’a dokunmanız bu aktarımlara açık rıza vermeniz anlamına gelir. Uygulama bu aktarımlar olmadan çalışamaz; bu yüzden rızanızı geri çekmek için hesabınızı ve uygulamayı silin. Google ile girişinizi sağlayan ve Google Play satın alımlarını işleyen Google, kendi gizlilik politikasına göre çalışır.
+Uygulamanın ilk ekranı bunu belirtir ve orada bir dil seçtikten sonra **Devam**'a dokunmanız bu aktarımlara açık rıza vermeniz anlamına gelir. Uygulama bu aktarımlar olmadan çalışamaz; bu yüzden rızanızı geri çekmek için hesabınızı ve uygulamayı silin. Google ile girişinizi sağlayan ve Google Play satın alımlarını işleyen Google, kendi gizlilik politikasına göre çalışır.
 
 ## Verileri ne kadar süre saklarız
 
@@ -139,9 +139,9 @@ Hesabınızı ve ona bağlı tüm verileri istediğiniz zaman uygulamadan silebi
 
 ## Haklarınız
 
-Hakkınızda hangi verileri tuttuğumuzu sorabilir, düzeltmemizi veya silmemizi isteyebilirsiniz. Hesabı uygulamadan silmek verileri kaldırır; bunun dışındaki her şey için vlntn.nzrnko@gmail.com adresine yazın, 30 gün içinde yanıt veririz. Ülkenizin kişisel verileri koruma otoritesine de şikâyette bulunabilirsiniz; Gürcistan'da bu kurum Devlet Denetim Ofisi'dir.
+Hakkınızda hangi verileri tuttuğumuzu sorabilir, düzeltmemizi veya silmemizi isteyebilirsiniz. Hesabı uygulamadan silmek verileri kaldırır; bunun dışındaki her şey için vlntn.nzrnko@gmail.com adresine yazın, 30 gün içinde yanıt veririz. Ülkenizin kişisel verileri koruma otoritesine de şikâyette bulunabilirsiniz; Gürcistan'da bu kurum Devlet Denetim Ofisi'dir (State Audit Office).
 
-Verileriniz size zarar verebilecek şekilde sızarsa, yasanın belirlediği süre içinde yetkili kuruma ve size bildiririz.
+Verileriniz size zarar verebilecek şekilde sızarsa, yasanın belirlediği süre içinde otoriteye ve size bildiririz.
 
 ## Çocuklar
 

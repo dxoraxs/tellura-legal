@@ -14,7 +14,7 @@ title: Dein Tellura-Konto löschen
 2. Scrolle nach unten und tippe auf **Konto und Daten löschen**.
 3. Tippe zur Bestätigung auf **Löschen**.
 
-Dein Konto wird sofort gelöscht, und die App beginnt neu mit einem neuen, leeren Gastkonto.
+Dein Konto wird sofort gelöscht, und die App startet von vorn mit einem neuen, leeren Gastkonto.
 
 ## Ohne die App
 
@@ -38,6 +38,6 @@ Die App löscht diese Daten auch auf deinem Handy. Heruntergeladene Spaziergäng
 
 ## Was gespeichert bleibt
 
-Absturzberichte, die deine Konto-ID nicht enthalten, bleiben bei Sentry, bis sie ablaufen, bis zu 90 Tage.
+Absturzberichte, die deine Konto-ID nicht enthalten, bleiben bei Sentry, bis ihre Speicherfrist abläuft, höchstens 90 Tage.
 
 Siehe auch die [Datenschutzerklärung](privacy.de).

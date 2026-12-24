@@ -137,7 +137,7 @@ You can delete your account and all data linked to it in the app at any time. Se
 
 ## Your rights
 
-You can ask what data we hold about you, ask us to correct it, or delete it. Deleting the account in the app removes it; for anything else, write to vlntn.nzrnko@gmail.com and we will answer within 30 days. You can also complain to the data protection authority of your country; in Georgia this is the State Audit Office.
+You can ask what data we hold about you, ask us to correct or delete it. Deleting the account in the app removes it; for anything else, write to vlntn.nzrnko@gmail.com and we will answer within 30 days. You can also complain to the data protection authority of your country; in Georgia this is the State Audit Office.
 
 If your data leaks in a way that may harm you, we will tell the authority and you within the time the law sets.
 

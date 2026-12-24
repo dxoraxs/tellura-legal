@@ -32,13 +32,13 @@ Tətbiqdə etdiklərinizdən yenidən tapmağı gözlədiyiniz şeyləri saxlay�
 
 Tətbiqdən rəy göndərsəniz, mesajınızı, seçdiyiniz mövzuları, tətbiqin versiyasını, platformanı (Android və ya iPhone), tətbiqin dilini və neçə gəzintini bitirdiyinizi saxlayırıq. Təkrar rəyləri ayırd edə bilmək üçün bu, hesabınıza bağlanır. Rəy göndərmək məcburi deyil.
 
-### Məkan məlumatı
+### Yerləşmə məlumatı
 
-Tellura xəritədə harada olduğunuzu və yaxınlıqda hansı məkanların olduğunu göstərmək üçün yerləşdiyiniz yeri soruşur. Bu, telefonunuzda baş verir.
+Tellura xəritədə harada olduğunuzu və yaxınlıqda hansı məkanların olduğunu göstərmək üçün yerləşmə məlumatınıza icazə istəyir. Bu, telefonunuzda baş verir.
 
 Yerləşdiyiniz yer telefondan iki halda çıxır:
 
-- **Piyada marşrut**: bir məkana, gəzintinin dayanacaqlarından keçməklə və ya naviqatorda. Tətbiq cari mövqeyinizi və marşrutun nöqtələrini serverimizə göndərir, server Mapbox-dan piyada marşrutu soruşur və onu qaytarır.
+- **Piyada marşrut**: bir məkana, gəzintinin dayanacaqlarından keçməklə və ya naviqatorda. Tətbiq cari mövqeyinizi və marşrutun nöqtələrini serverimizə göndərir, server Mapbox-dan piyada marşrutu istəyir və onu qaytarır.
 - **Bələdçi**: ondan nəsə soruşanda. Tətbiq başlanğıc nöqtənizi və seçmisinizsə, son nöqtənizi serverimizə göndərir, server də ətrafdakı məkanları seçir. Daha sonra nəyin göndərildiyi aşağıda "Bələdçi" bölməsində yazılıb.
 
 Mövqeyinizi saxlamırıq. Yerləşmə icazəsi məcburi deyil: icazə verməsəniz də tətbiq işləyir, sadəcə "siz buradasınız" nöqtəsi və olduğunuz yerdən istiqamət göstərilməyəcək.
@@ -54,7 +54,7 @@ Bələdçidən nəsə soruşanda tətbiq serverimizə sözlərinizi, bu söhbət
 - sözlərinizi və o ana qədərki söhbəti;
 - maraqlarınızı, tətbiqin dilini və yerli vaxtı;
 - Məkanlarım bölməsindəki məkanlarınızın adlarını və nişanlarını, koordinatları olmadan;
-- ətrafınızdakı şəhər məkanlarının sizdən olan məsafə və istiqamətlə siyahısını. Dəqiq koordinatlarınız göndərilmir, lakin bu siyahı təxminən harada olduğunuzu göstərir;
+- ətrafınızdakı şəhər məkanlarının siyahısını, sizə olan məsafə və istiqaməti ilə birlikdə. Dəqiq koordinatlarınız göndərilmir, lakin bu siyahı təxminən harada olduğunuzu göstərir;
 - hava proqnozunu.
 
 Google bizdən adınızı, e-poçtunuzu və ya hesab identifikatorunuzu almır. Google bu sorğulardan məhsullarını təkmilləşdirmək üçün istifadə etmir və sui-istifadəni aşkar etmək üçün onları məhdud müddət saxlayır. Gizli saxlamaq istədiyiniz heç nəyi bələdçiyə deməyin və ya məkanın adına yazmayın.
@@ -73,7 +73,7 @@ Daha sonra tətbiq tanınmış mətni, dili və tanıyıcının əminlik göstə
 
 Tətbiq nəyin işlədiyini görə bilməyimiz üçün onda baş verənləri qeyd edir: məsələn, tətbiqin açıldığını, məkanın açıldığını, hekayənin səsləndirildiyini və onun nə qədərinin dinlənildiyini, gəzintinin başlandığını və ya bitirildiyini. Hər hadisədə hesab identifikatorunuz, cari tətbiq sessiyasının təsadüfi identifikatoru, tətbiqin versiyası, interfeys və səsləndirmə dili və telefonunuzun region parametrindəki ölkə kodu (məsələn, "GE") olur. Ölkə kodu yerləşdiyiniz yerdən və ya IP ünvanınızdan deyil, telefonunuzun parametrlərindən götürülür.
 
-Google Play-dən quraşdırdıqdan sonra ilk açılışda tətbiq quraşdırma keçidini də bir dəfə oxuyur və orada kampaniya etiketləri varsa, qeyd edir: mənbəni (`utm_source`), kampaniyanı (`utm_campaign`) və keçidin hansı şəhər üçün yaradıldığını. Onlar insanları tətbiqə hansı keçidin və ya videonun gətirdiyini göstərir. Keçiddən başqa heç nə saxlanılmır.
+Google Play-dən quraşdırdıqdan sonra ilk açılışda tətbiq quraşdırma keçidini də bir dəfə oxuyur və orada kampaniya etiketləri varsa, qeyd edir: mənbəni (`utm_source`), kampaniyanı (`utm_campaign`) və keçidin hansı şəhər üçün yaradıldığını. Onlar insanları tətbiqə hansı keçidin və ya videonun gətirdiyini göstərir. Keçiddəki başqa heç bir məlumat saxlanılmır.
 
 Bu hadisələrdə heç vaxt e-poçtunuz, adınız, yerləşdiyiniz yer, dediyiniz hər hansı söz və ya yazdığınız mətn olmur. Onlar serverimizdə saxlanılır və hesabınızla birlikdə silinir.
 
@@ -83,7 +83,7 @@ Tətbiq çökəndə və ya xəta ilə qarşılaşanda düzəldə bilməyimiz ü�
 
 ### Alışlar
 
-Tellura tətbiqdaxili birdəfəlik alışlar təklif edir: bir şəhərin bütün tam hekayələrini açan şəhər alışı və 12 tam hekayəlik paket; paketdəki hekayələri istənilən şəhərdə bir-bir və ya bütöv gəzintini birdəfəlik açmaqla istifadə edirsiniz. Tellura-nın əvvəlki versiyası hələ də bir gəzintilik və üç gəzintilik biletlər təklif edir. Əvvəllər alınmış gəzintilər və şəhərlər açıq qalır. Tam hekayəsini açdığınız məkanlar, qalan tam hekayələrinizin sayı və aldığınız şəhərlər və gəzintilər Tellura hesabınızda saxlanılır; alış üzrə pul qaytarılarsa, onun açdığı məzmun yenidən bağlanır. Ödənişi Google Play həyata keçirir və biz kart məlumatlarınızı heç vaxt görmürük. Alış tokenini, sifariş identifikatorunu, məhsulu və alışın vaxtını alıb saxlayırıq və onlardan yalnız hesabınızda məzmunun kilidini açmaq üçün istifadə edirik. Alışla birlikdə tətbiq Google Play-ə Tellura hesab identifikatorunuzun birtərəfli heşini də göndərir ki, alış həmin hesaba bağlı qalsın. Alış üzrə pul qaytarılanda və ya çarcbek edildikdə, alışın yenidən istifadə olunmasının qarşısını almaq üçün onun hesabınızla heç bir bağlantısı olmayan qeydini saxlayırıq. Bu qeyddə alış tokeni, sifariş identifikatoru, qaytarma vaxtı və Google-un bildirdiyi qaytarma kodları olur və o, hesabınızı sildikdən sonra da qalır. Bu bölmədəki qalan hər şey hesabınızla birlikdə silinir.
+Tellura tətbiqdaxili birdəfəlik alışlar təklif edir: bir şəhərin bütün tam hekayələrini açan şəhər alışı və 12 tam hekayəlik paket; paketdəki hekayələri istənilən şəhərdə bir-bir və ya bütöv gəzintini birdəfəlik açmaqla istifadə edirsiniz. Tellura-nın əvvəlki versiyası hələ də bir gəzintilik və üç gəzintilik biletlər təklif edir. Əvvəllər alınmış gəzintilər və şəhərlər açıq qalır. Tam hekayəsini açdığınız məkanlar, qalan tam hekayələrinizin sayı və aldığınız şəhərlər və gəzintilər Tellura hesabınızda saxlanılır; alış üzrə pul qaytarılarsa, onun açdığı məzmun yenidən bağlanır. Ödənişi Google Play həyata keçirir və biz kart məlumatlarınızı heç vaxt görmürük. Alış tokenini, sifariş identifikatorunu, məhsulu və alışın vaxtını alıb saxlayırıq və onlardan yalnız hesabınızda məzmunun kilidini açmaq üçün istifadə edirik. Alışla birlikdə tətbiq Google Play-ə Tellura hesab identifikatorunuzun birtərəfli heşini də göndərir ki, alış həmin hesaba bağlı qalsın. Alış üzrə pul qaytarılanda və ya ödəniş bank vasitəsilə geri qaytarılanda (chargeback), alışın yenidən istifadə olunmasının qarşısını almaq üçün onun hesabınızla heç bir bağlantısı olmayan qeydini saxlayırıq. Bu qeyddə alış tokeni, sifariş identifikatoru, qaytarma vaxtı və Google-un bildirdiyi qaytarma kodları olur və o, hesabınızı sildikdən sonra da qalır. Bu bölmədəki qalan hər şey hesabınızla birlikdə silinir.
 
 ### Xəritə
 
@@ -123,11 +123,11 @@ Serverimiz (Supabase) və orada saxlanılan hər şey Avropa İttifaqında, Alma
 - **Sentry** nasazlıq hesabatlarını alır.
 - **Resend** e-poçtla daxil olsanız, giriş kodu məktubunu göndərir.
 - **Mapbox** xəritəni çəkir və piyada marşrutları qurur: marşrut istəyəndə mövqeyinizi alır, xəritə yüklənəndə isə IP ünvanınızı görür.
-- **Google Gemini** bələdçi üçün cavab verir: yalnız bələdçidən nəsə soruşanda "Bələdçi" bölməsində sadalananları alır.
+- **Google Gemini** bələdçinin cavablarını hazırlayır: yalnız bələdçidən nəsə soruşanda "Bələdçi" bölməsində sadalananları alır.
 
 Hava xidməti WeatherAPI.com Birləşmiş Krallıqdadır və sizin haqqınızda heç bir məlumat almır.
 
-Tətbiqin ilk ekranında bu deyilir və orada dil seçdikdən sonra **Davam et** düyməsini basmağınız bu ötürmələrə razılığınızdır. Tətbiq onlarsız işləyə bilmir, buna görə razılığınızı geri götürmək üçün hesabınızı və tətbiqi silin. Sizi Google ilə daxil edən və Google Play alışlarını emal edən Google öz məxfilik siyasəti əsasında fəaliyyət göstərir.
+Tətbiqin ilk ekranında bu deyilir və orada dil seçdikdən sonra **Davam et** düyməsinə toxunmağınız bu ötürmələrə razılığınızdır. Tətbiq onlarsız işləyə bilmir, buna görə razılığınızı geri götürmək üçün hesabınızı və tətbiqi silin. Sizi Google ilə daxil edən və Google Play alışlarını emal edən Google öz məxfilik siyasəti əsasında fəaliyyət göstərir.
 
 ## Məlumatları nə qədər saxlayırıq
 
@@ -135,17 +135,17 @@ Hesabınızı və ona bağlı hər şeyi siz hesabı silənə qədər saxlayır�
 
 ## Hesabınızı silmək
 
-Hesabınızı və ona bağlı bütün məlumatları istənilən vaxt tətbiqdə silə bilərsiniz. Bax: [hesabınızı necə silməli](delete-account.az).
+Hesabınızı və ona bağlı bütün məlumatları istənilən vaxt tətbiqdə silə bilərsiniz. Bax: [hesabınızı necə silmək olar](delete-account.az).
 
 ## Hüquqlarınız
 
-Sizin haqqınızda hansı məlumatları saxladığımızı soruşa, onları düzəltməyimizi və ya silməyimizi istəyə bilərsiniz. Hesabı tətbiqdə silmək məlumatları silir; başqa istənilən məsələ üçün vlntn.nzrnko@gmail.com ünvanına yazın, 30 gün ərzində cavab verəcəyik. Ölkənizin fərdi məlumatların mühafizəsi üzrə orqanına da şikayət edə bilərsiniz; Gürcüstanda bu, Dövlət Audit Xidmətidir.
+Sizin haqqınızda hansı məlumatları saxladığımızı soruşa, onları düzəltməyimizi və ya silməyimizi istəyə bilərsiniz. Hesabı tətbiqdə silmək məlumatları silir; başqa istənilən məsələ üçün vlntn.nzrnko@gmail.com ünvanına yazın, 30 gün ərzində cavab verəcəyik. Ölkənizin fərdi məlumatların mühafizəsi üzrə orqanına da şikayət edə bilərsiniz; Gürcüstanda bu, Dövlət Audit Xidmətidir (State Audit Office).
 
 Məlumatlarınız sizə zərər verə biləcək şəkildə sızarsa, qanunla müəyyən edilmiş müddətdə səlahiyyətli orqana və sizə xəbər verəcəyik.
 
 ## Uşaqlar
 
-Tellura böyüklər, 18 yaşı və daha yuxarı olan şəxslər üçün hazırlanıb. Biz bilərəkdən uşaqlardan məlumat toplamırıq. Hesabın uşağa aid olduğunu öyrənsək, onu silirik.
+Tellura böyüklər, 18 və daha yuxarı yaşda olan şəxslər üçün hazırlanıb. Biz bilərəkdən uşaqlardan məlumat toplamırıq. Hesabın uşağa aid olduğunu öyrənsək, onu silirik.
 
 ## Dəyişikliklər
 

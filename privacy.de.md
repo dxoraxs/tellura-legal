@@ -18,7 +18,7 @@ Tellura ist eine Audioguide-App für Spaziergänge durch eine Stadt. Sie stammt 
 
 ### Dein Konto
 
-Wenn du Tellura zum ersten Mal öffnest, legt die App ein Gastkonto für dich an. Es ist eine zufällige ID, die weder mit deinem Namen noch mit deiner E-Mail-Adresse oder Telefonnummer verknüpft ist. Damit speichern wir deine Einstellungen, gespeicherten Orte, Bewertungen und gehörten Orte auf unserem Server. Nach der Anmeldung kommen deine gespeicherten Orte, Bewertungen und gehörten Orte zurück, wenn du die App neu installierst oder dich auf einem neuen Handy anmeldest; was du auf diesem Handy als Gast gemacht hast, wird deinem Konto hinzugefügt. Wenn du die frühere einmalige Freischaltung für Tiflis gekauft hast, bleibt der Kauf durch die Anmeldung mit Google über Neuinstallationen und Handys hinweg in deinem Konto; als Gast holt „Wiederherstellen“ mit demselben Google-Play-Konto den Kauf zurück, und sobald ein Kauf zu einem angemeldeten Konto gehört, melde dich mit diesem Konto an, um ihn auf einem anderen Handy zu nutzen. Die ganzen Geschichten, die du öffnest, die Anzahl der ganzen Geschichten, die du noch übrig hast, die Stadt, die du kaufst, und die früher gekauften Spaziergänge werden in deinem Tellura-Konto gespeichert. Wenn du Gast bist und die App neu installierst, ohne dich anzumelden, verlierst du sie. Ohne dieses Konto kannst du die App nicht nutzen.
+Wenn du Tellura zum ersten Mal öffnest, legt die App ein Gastkonto für dich an. Es ist eine zufällige ID, die weder mit deinem Namen noch mit deiner E-Mail-Adresse oder Telefonnummer verknüpft ist. Damit speichern wir deine Einstellungen, gespeicherten Orte, Bewertungen und gehörten Orte auf unserem Server. Nach der Anmeldung kommen deine gespeicherten Orte, Bewertungen und gehörten Orte zurück, wenn du die App neu installierst oder dich auf einem neuen Handy anmeldest; was du auf diesem Handy als Gast gemacht hast, wird deinem Konto hinzugefügt. Wenn du die frühere einmalige Freischaltung für Tiflis gekauft hast, bleibt der Kauf durch die Anmeldung mit Google über Neuinstallationen und Handywechsel hinweg in deinem Konto; als Gast holt „Wiederherstellen“ mit demselben Google-Play-Konto den Kauf zurück, und sobald ein Kauf zu einem angemeldeten Konto gehört, melde dich mit diesem Konto an, um ihn auf einem anderen Handy zu nutzen. Die ganzen Geschichten, die du öffnest, die Anzahl der ganzen Geschichten, die du noch übrig hast, die Stadt, die du kaufst, und die früher gekauften Spaziergänge werden in deinem Tellura-Konto gespeichert. Wenn du Gast bist und die App neu installierst, ohne dich anzumelden, verlierst du sie. Ohne dieses Konto kannst du die App nicht nutzen.
 
 ### Anmeldung
 
@@ -71,7 +71,7 @@ Die App sendet dann den erkannten Text, die Sprache und den Konfidenzwert der Sp
 
 ### Nutzungsstatistiken
 
-Die App zeichnet auf, was in ihr passiert, damit wir sehen, was funktioniert: zum Beispiel, dass die App geöffnet wurde, ein Ort geöffnet wurde, eine Geschichte abgespielt und wie viel davon gehört wurde, ein Spaziergang begonnen oder beendet wurde. Jedes Ereignis enthält deine Konto-ID, eine zufällige ID für die aktuelle App-Sitzung, die App-Version, die Sprache der Oberfläche und der Erzählung sowie den Ländercode aus der Regionseinstellung deines Handys (zum Beispiel „GE“). Der Ländercode stammt aus den Einstellungen deines Handys, nicht aus deinem Standort oder deiner IP-Adresse.
+Die App zeichnet auf, was in ihr passiert, damit wir sehen, was funktioniert: zum Beispiel, dass die App geöffnet wurde, ein Ort geöffnet wurde, eine Geschichte abgespielt wurde und wie viel davon gehört wurde, ein Spaziergang begonnen oder beendet wurde. Jedes Ereignis enthält deine Konto-ID, eine zufällige ID für die aktuelle App-Sitzung, die App-Version, die Sprache der Oberfläche und der Erzählung sowie den Ländercode aus der Regionseinstellung deines Handys (zum Beispiel „GE“). Der Ländercode stammt aus den Einstellungen deines Handys, nicht aus deinem Standort oder deiner IP-Adresse.
 
 Beim ersten Start nach der Installation über Google Play liest die App außerdem einmal den Installationslink aus und erfasst die darin enthaltenen Kampagnen-Tags, falls vorhanden: die Quelle (`utm_source`), die Kampagne (`utm_campaign`) und die Stadt, für die der Link erstellt wurde. Sie zeigen uns, welcher Link oder welches Video Menschen zur App gebracht hat. Sonst wird nichts aus dem Link gespeichert.
 
@@ -127,7 +127,7 @@ Vier Dienste, die wir nutzen, sitzen in den USA, wo personenbezogene Daten wenig
 
 Der Wetterdienst, WeatherAPI.com, sitzt im Vereinigten Königreich und erhält keine Daten über dich.
 
-Der erste Bildschirm der App sagt das, und wenn du dort nach der Wahl einer Sprache auf **Weiter** tippst, gibst du deine Einwilligung in diese Übermittlungen. Ohne sie kann die App nicht funktionieren. Um deine Einwilligung zu widerrufen, lösche daher dein Konto und die App. Google, das dich mit Google anmeldet und Käufe über Google Play abwickelt, arbeitet nach seiner eigenen Datenschutzerklärung.
+Der erste Bildschirm der App sagt das, und wenn du dort nach der Wahl einer Sprache auf **Weiter** tippst, gibst du deine Einwilligung in diese Übermittlungen. Ohne diese Übermittlungen kann die App nicht funktionieren. Um deine Einwilligung zu widerrufen, lösche daher dein Konto und die App. Google, das dich mit Google anmeldet und Käufe über Google Play abwickelt, arbeitet nach seiner eigenen Datenschutzerklärung.
 
 ## Wie lange wir Daten speichern
 
@@ -135,11 +135,11 @@ Wir speichern dein Konto und alles, was damit verknüpft ist, bis du das Konto l
 
 ## Dein Konto löschen
 
-Du kannst dein Konto und alle damit verknüpften Daten jederzeit in der App löschen. Siehe [wie du dein Konto löschst](delete-account.de).
+Du kannst dein Konto und alle damit verknüpften Daten jederzeit in der App löschen. [So löschst du dein Konto](delete-account.de).
 
 ## Deine Rechte
 
-Du kannst fragen, welche Daten wir über dich gespeichert haben, ihre Berichtigung verlangen oder sie löschen. Das Löschen des Kontos in der App entfernt sie; für alles andere schreib an vlntn.nzrnko@gmail.com, und wir antworten innerhalb von 30 Tagen. Du kannst dich auch bei der Datenschutzaufsichtsbehörde deines Landes beschweren; in Georgien ist das der Staatliche Rechnungshof (State Audit Office).
+Du kannst fragen, welche Daten wir über dich gespeichert haben, ihre Berichtigung oder ihre Löschung verlangen. Das Löschen des Kontos in der App entfernt sie; für alles andere schreib an vlntn.nzrnko@gmail.com, und wir antworten innerhalb von 30 Tagen. Du kannst dich auch bei der Datenschutzaufsichtsbehörde deines Landes beschweren; in Georgien ist das der Staatliche Rechnungshof (State Audit Office).
 
 Wenn deine Daten auf eine Weise nach außen gelangen, die dir schaden kann, informieren wir die Behörde und dich innerhalb der gesetzlich vorgesehenen Frist.
 
