@@ -2,7 +2,7 @@
 title: Tellura Privacy Policy
 ---
 
-[На русском](privacy.ru)
+[Русский](privacy.ru) · [Deutsch](privacy.de) · [Polski](privacy.pl) · [Türkçe](privacy.tr) · [Українська](privacy.uk) · [Беларуская](privacy.be) · [Қазақша](privacy.kk) · [Azərbaycanca](privacy.az) · [ქართული](privacy.ka) · [Հայերեն](privacy.hy) · [עברית](privacy.he)
 
 # Tellura Privacy Policy
 
@@ -125,7 +125,7 @@ Four services we use are in the USA, where personal data is protected less than 
 
 The weather service, WeatherAPI.com, is in the United Kingdom and receives no data about you.
 
-The first screen of the app says this, and choosing a language there is your consent to these transfers. The app cannot work without them, so to withdraw your consent, delete your account and the app. Google, which signs you in with Google and processes Google Play purchases, works under its own privacy policy.
+The first screen of the app says this, and tapping **Continue** there after you choose a language is your consent to these transfers. The app cannot work without them, so to withdraw your consent, delete your account and the app. Google, which signs you in with Google and processes Google Play purchases, works under its own privacy policy.
 
 ## How long we keep data
 
