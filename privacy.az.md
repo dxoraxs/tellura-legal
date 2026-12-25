@@ -6,7 +6,7 @@ title: Tellura Məxfilik Siyasəti
 
 # Tellura Məxfilik Siyasəti
 
-*Bu, tərcümədir. [İngiliscə versiyadan](privacy) fərqlənərsə, İngiliscə versiya qüvvədədir.*
+*Bu, tərcümədir. [İngiliscə versiyadan](privacy) fərqlənərsə, ingiliscə versiya qüvvədədir.*
 
 Son yenilənmə: 24 dekabr 2026
 
@@ -61,7 +61,7 @@ Google bizdən adınızı, e-poçtunuzu və ya hesab identifikatorunuzu almır. 
 
 Havanı nəzərə alıb cavab vermək üçün serverimiz **WeatherAPI.com**-dan proqnoz istəyir. O, cihazınızın koordinatlarını deyil, yalnız Tbilisinin mərkəzindəki sabit bir nöqtəni göndərir və sizin haqqınızda heç nə göndərmir.
 
-Söhbəti saxlamırıq. Gündəlik limiti tətbiq etmək üçün sorğuları hesab identifikatorunuza və IP ünvanınızın birtərəfli heşinə görə sayırıq; bu sayğaclar bir neçə gün ərzində silinir.
+Söhbəti saxlamırıq. Gündəlik limiti tətbiq etmək üçün sorğuları hesab identifikatorunuza və IP ünvanınızın geri çevrilə bilməyən heş-koduna görə sayırıq; bu sayğaclar bir neçə gün ərzində silinir.
 
 ### Səsli əmrlər
 

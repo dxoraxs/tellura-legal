@@ -6,7 +6,7 @@ title: Tellura hesabınızı silin
 
 # Tellura hesabınızı silin
 
-*Bu, tərcümədir. [İngiliscə versiyadan](delete-account) fərqlənərsə, İngiliscə versiya qüvvədədir.*
+*Bu, tərcümədir. [İngiliscə versiyadan](delete-account) fərqlənərsə, ingiliscə versiya qüvvədədir.*
 
 ## Tətbiqdə
 
