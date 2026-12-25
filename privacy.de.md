@@ -8,7 +8,7 @@ title: Datenschutzerklärung von Tellura
 
 *Dies ist eine Übersetzung. Weicht sie von der [englischen Fassung](privacy) ab, gilt die englische Fassung.*
 
-Zuletzt aktualisiert: 24. Dezember 2026
+Zuletzt aktualisiert: 25. Dezember 2026
 
 ## Wer wir sind
 

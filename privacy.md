@@ -6,7 +6,7 @@ title: Tellura Privacy Policy
 
 # Tellura Privacy Policy
 
-Last updated: December 24, 2026
+Last updated: December 25, 2026
 
 ## Who we are
 

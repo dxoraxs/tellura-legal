@@ -8,7 +8,7 @@ title: Tellura Gizlilik Politikası
 
 *Bu bir çeviridir. [İngilizce sürümden](privacy) farklı olması durumunda İngilizce sürüm geçerlidir.*
 
-Son güncelleme: 24 Aralık 2026
+Son güncelleme: 25 Aralık 2026
 
 ## Biz kimiz
 

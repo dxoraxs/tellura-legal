@@ -8,7 +8,7 @@ title: Polityka prywatności Tellura
 
 *To jest tłumaczenie. Jeśli różni się od [wersji angielskiej](privacy), obowiązuje wersja angielska.*
 
-Ostatnia aktualizacja: 24 grudnia 2026 r.
+Ostatnia aktualizacja: 25 grudnia 2026 r.
 
 ## Kim jesteśmy
 

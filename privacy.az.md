@@ -8,7 +8,7 @@ title: Tellura Məxfilik Siyasəti
 
 *Bu, tərcümədir. [İngiliscə versiyadan](privacy) fərqlənərsə, ingiliscə versiya qüvvədədir.*
 
-Son yenilənmə: 24 dekabr 2026
+Son yenilənmə: 25 dekabr 2026
 
 ## Biz kimik
 
