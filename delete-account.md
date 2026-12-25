@@ -2,13 +2,13 @@
 title: Delete your Tellura account
 ---
 
-[На русском](delete-account.ru)
+[Русский](delete-account.ru) · [Deutsch](delete-account.de) · [Polski](delete-account.pl) · [Türkçe](delete-account.tr) · [Українська](delete-account.uk) · [Беларуская](delete-account.be) · [Қазақша](delete-account.kk) · [Azərbaycanca](delete-account.az) · [ქართული](delete-account.ka) · [Հայերեն](delete-account.hy) · [עברית](delete-account.he)
 
 # Delete your Tellura account
 
 ## In the app
 
-1. Open the **Me** tab.
+1. Open the **Library** tab (**Me** in earlier versions).
 2. Scroll to the bottom and tap **Delete account and data**.
 3. Tap **Delete** to confirm.
 

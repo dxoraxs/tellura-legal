@@ -2,11 +2,11 @@
 title: Tellura Privacy Policy
 ---
 
-[На русском](privacy.ru)
+[Русский](privacy.ru) · [Deutsch](privacy.de) · [Polski](privacy.pl) · [Türkçe](privacy.tr) · [Українська](privacy.uk) · [Беларуская](privacy.be) · [Қазақша](privacy.kk) · [Azərbaycanca](privacy.az) · [ქართული](privacy.ka) · [Հայերեն](privacy.hy) · [עברית](privacy.he)
 
 # Tellura Privacy Policy
 
-Last updated: December 24, 2026
+Last updated: December 25, 2026
 
 ## Who we are
 
@@ -125,7 +125,7 @@ Four services we use are in the USA, where personal data is protected less than 
 
 The weather service, WeatherAPI.com, is in the United Kingdom and receives no data about you.
 
-The first screen of the app says this, and choosing a language there is your consent to these transfers. The app cannot work without them, so to withdraw your consent, delete your account and the app. Google, which signs you in with Google and processes Google Play purchases, works under its own privacy policy.
+The first screen of the app says this, and tapping **Continue** there after you choose a language is your consent to these transfers. The app cannot work without them, so to withdraw your consent, delete your account and the app. Google, which signs you in with Google and processes Google Play purchases, works under its own privacy policy.
 
 ## How long we keep data
 
@@ -137,7 +137,7 @@ You can delete your account and all data linked to it in the app at any time. Se
 
 ## Your rights
 
-You can ask what data we hold about you, ask us to correct it, or delete it. Deleting the account in the app removes it; for anything else, write to vlntn.nzrnko@gmail.com and we will answer within 30 days. You can also complain to the data protection authority of your country; in Georgia this is the State Audit Office.
+You can ask what data we hold about you, ask us to correct or delete it. Deleting the account in the app removes it; for anything else, write to vlntn.nzrnko@gmail.com and we will answer within 30 days. You can also complain to the data protection authority of your country; in Georgia this is the State Audit Office.
 
 If your data leaks in a way that may harm you, we will tell the authority and you within the time the law sets.
 
