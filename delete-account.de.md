@@ -32,7 +32,7 @@ Dein Konto und alles, was auf unserem Server damit verknüpft ist:
 - deine Bewertungen von Orten und Spaziergängen
 - Feedback, das du gesendet hast
 - Nutzungsstatistiken, die für dein Konto erfasst wurden
-- Kaufdaten (Kauftoken, Bestellnummer, Produkt und Zeitpunkt); die Zahlung selbst bleibt bei Google Play, und die frühere einmalige Freischaltung für Tiflis kann auf einem neuen Konto mit „Wiederherstellen“ und demselben Google-Play-Konto wiederhergestellt werden
+- Kaufdaten (Kauftoken, Bestellnummer, Produkt und Zeitpunkt); die Zahlung selbst bleibt bei Google Play, und die frühere einmalige Freischaltung für Tiflis kann auf einem neuen Konto mit „Kauf wiederherstellen“ und demselben Google-Play-Konto wiederhergestellt werden
 
 Die App löscht diese Daten auch auf deinem Handy. Heruntergeladene Spaziergänge bleiben auf dem Handy, bis du die App entfernst.
 

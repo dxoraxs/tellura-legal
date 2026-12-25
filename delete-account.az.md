@@ -32,7 +32,7 @@ Hesabınız və serverimizdə ona bağlı hər şey:
 - məkanlara və gəzintilərə verdiyiniz reytinqlər
 - göndərdiyiniz rəylər
 - hesabınız üçün qeyd edilmiş istifadə statistikası
-- alış qeydləri (alış tokeni, sifariş identifikatoru, məhsul və vaxt); ödənişin özü Google Play-də qalır, əvvəlki birdəfəlik Tbilisi kilid açma alışı isə "Bərpa et" və eyni Google Play hesabı ilə yeni hesabda bərpa edilə bilər
+- alış qeydləri (alış tokeni, sifariş identifikatoru, məhsul və vaxt); ödənişin özü Google Play-də qalır, əvvəlki birdəfəlik Tbilisi kilid açma alışı isə "Alışı bərpa et" və eyni Google Play hesabı ilə yeni hesabda bərpa edilə bilər
 
 Tətbiq bu məlumatları telefonunuzdan da təmizləyir. Endirilmiş gəzintilər tətbiqi silənə qədər telefonda qalır.
 

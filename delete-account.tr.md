@@ -32,7 +32,7 @@ Hesabınız ve sunucumuzda ona bağlı her şey:
 - yerlere ve yürüyüşlere verdiğiniz puanlar
 - gönderdiğiniz geri bildirimler
 - hesabınız için kaydedilen kullanım istatistikleri
-- satın alma kayıtları (satın alma jetonu, sipariş kimliği, ürün ve zaman); ödemenin kendisi Google Play'de kalır ve daha önceki tek seferlik Tiflis kilit açma satın alımı, "Geri yükle" ve aynı Google Play hesabı ile yeni bir hesapta geri yüklenebilir
+- satın alma kayıtları (satın alma jetonu, sipariş kimliği, ürün ve zaman); ödemenin kendisi Google Play'de kalır ve daha önceki tek seferlik Tiflis kilit açma satın alımı, "Satın alımı geri yükle" ve aynı Google Play hesabı ile yeni bir hesapta geri yüklenebilir
 
 Uygulama bu verileri telefonunuzdan da temizler. İndirilen yürüyüşler, uygulamayı kaldırana kadar telefonda kalır.
 
