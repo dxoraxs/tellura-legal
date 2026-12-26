@@ -8,7 +8,7 @@ title: Tellura Məxfilik Siyasəti
 
 *Bu, tərcümədir. [İngiliscə versiyadan](privacy) fərqlənərsə, ingiliscə versiya qüvvədədir.*
 
-Son yenilənmə: 25 dekabr 2026
+Son yenilənmə: 27 dekabr 2026
 
 ## Biz kimik
 
@@ -40,6 +40,10 @@ Yerləşdiyiniz yer telefondan iki halda çıxır:
 
 - **Piyada marşrut**: bir məkana, gəzintinin dayanacaqlarından keçməklə və ya naviqatorda. Tətbiq cari mövqeyinizi və marşrutun nöqtələrini serverimizə göndərir, server Mapbox-dan piyada marşrutu istəyir və onu qaytarır.
 - **Bələdçi**: ondan nəsə soruşanda. Tətbiq başlanğıc nöqtənizi və seçmisinizsə, son nöqtənizi serverimizə göndərir, server də ətrafdakı məkanları seçir. Daha sonra nəyin göndərildiyi aşağıda "Bələdçi" bölməsində yazılıb.
+
+Gəzinti zamanı hekayələr özü başlayırsa, Tellura dayanacağa çatanda hekayəni başlatmaq üçün yerləşmə məlumatınızdan ekran sönülü olanda da istifadə edir. Bildirişlərə icazə versəniz, bütün bu müddətdə bildiriş görünür. Bu, telefonunuzda baş verir və gəzintidən çıxanda, onu bitirəndə və ya bunu gəzinti kartında söndürəndə dayanır.
+
+Tətbiq şəhərlərimizdən sonuncu dəfə hansında və nə vaxt olduğunuzu telefonunuzda yadda saxlayır. Yalnız şəhər saxlanılır, mövqeyiniz yox, və heç yerə göndərilmir. Gəzinti xatırlatmalarını yandırsanız, tətbiq baxdığınız gəzintini xatırladıb-xatırlatmamağa buna əsasən qərar verir: yalnız son 36 saatda həmin şəhərdə olmusunuzsa. Xatırlatmaları tətbiqin parametrlərində və ya xatırlatmanın özündəki düymə ilə söndürə bilərsiniz.
 
 Mövqeyinizi saxlamırıq. Yerləşmə icazəsi məcburi deyil: icazə verməsəniz də tətbiq işləyir, sadəcə "siz buradasınız" nöqtəsi və olduğunuz yerdən istiqamət göstərilməyəcək.
 

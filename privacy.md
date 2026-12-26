@@ -6,7 +6,7 @@ title: Tellura Privacy Policy
 
 # Tellura Privacy Policy
 
-Last updated: December 25, 2026
+Last updated: December 27, 2026
 
 ## Who we are
 
@@ -38,6 +38,10 @@ Your location leaves the phone in two cases:
 
 - **A walking route**: to a place, through the stops of a walk or in the navigator. The app sends your current position and the points of the route to our server, which asks Mapbox for the walking route and returns it.
 - **The guide**: when you ask it something. The app sends your start point, and the finish if you chose one, to our server, which picks the places around it. See "The guide" below for what goes further.
+
+During a walk, when stories are set to start on their own, Tellura also uses your location while the screen is off, so that a story starts when you reach a stop. If you allow notifications, one is shown the whole time. This happens on your phone and stops when you leave the walk, finish it or turn this off on the walk card.
+
+The app remembers on your phone which of our cities you were last in and when. It keeps the city only, not your position, and does not send it anywhere. If you turn on walk reminders, the app uses this to decide whether to remind you about a walk you looked at: it does so only if you were in that city in the last 36 hours. You can turn reminders off in the app settings or with the button in the reminder itself.
 
 We do not store your position. Location is optional: if you do not allow it, the app still works, without the "you are here" dot and directions from where you stand.
 

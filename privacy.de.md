@@ -8,7 +8,7 @@ title: Datenschutzerklärung von Tellura
 
 *Dies ist eine Übersetzung. Weicht sie von der [englischen Fassung](privacy) ab, gilt die englische Fassung.*
 
-Zuletzt aktualisiert: 25. Dezember 2026
+Zuletzt aktualisiert: 27. Dezember 2026
 
 ## Wer wir sind
 
@@ -40,6 +40,10 @@ In zwei Fällen verlässt dein Standort das Handy:
 
 - **Ein Fußweg**: zu einem Ort, durch die Stationen eines Spaziergangs oder im Navigator. Die App sendet deine aktuelle Position und die Punkte der Route an unseren Server, der Mapbox nach dem Fußweg fragt und ihn zurückgibt.
 - **Der Guide**: wenn du ihn etwas fragst. Die App sendet deinen Startpunkt und, falls du eines gewählt hast, das Ziel an unseren Server, der die Orte in der Umgebung auswählt. Was darüber hinaus weitergegeben wird, steht unten unter „Der Guide“.
+
+Wenn Geschichten während eines Spaziergangs von selbst starten, nutzt Tellura deinen Standort auch bei ausgeschaltetem Bildschirm, damit eine Geschichte beginnt, sobald du an einer Station ankommst. Wenn du Benachrichtigungen erlaubst, ist die ganze Zeit eine zu sehen. Das geschieht auf deinem Handy und endet, wenn du den Spaziergang verlässt, ihn beendest oder die Funktion auf der Spaziergangskarte ausschaltest.
+
+Die App merkt sich auf deinem Handy, in welcher unserer Städte du zuletzt warst und wann. Sie speichert nur die Stadt, nicht deine Position, und sendet sie nirgendwohin. Wenn du Erinnerungen an Spaziergänge einschaltest, entscheidet die App damit, ob sie dich an einen Spaziergang erinnert, den du dir angesehen hast: nur, wenn du in den letzten 36 Stunden in dieser Stadt warst. Du kannst die Erinnerungen in den App-Einstellungen oder mit dem Button in der Erinnerung selbst ausschalten.
 
 Wir speichern deine Position nicht. Der Standort ist freiwillig: Wenn du ihn nicht erlaubst, funktioniert die App trotzdem, nur ohne den Punkt „Du bist hier“ und ohne Wegbeschreibungen von deinem Standpunkt aus.
 

@@ -8,7 +8,7 @@ title: Polityka prywatności Tellura
 
 *To jest tłumaczenie. Jeśli różni się od [wersji angielskiej](privacy), obowiązuje wersja angielska.*
 
-Ostatnia aktualizacja: 25 grudnia 2026 r.
+Ostatnia aktualizacja: 27 grudnia 2026 r.
 
 ## Kim jesteśmy
 
@@ -40,6 +40,10 @@ Twoja lokalizacja opuszcza telefon w dwóch przypadkach:
 
 - **Trasa piesza**: do miejsca, przez przystanki spaceru lub w nawigatorze. Aplikacja wysyła twoją aktualną pozycję i punkty trasy na nasz serwer, który pyta Mapbox o trasę pieszą i ją odsyła.
 - **Przewodnik**: gdy o coś go pytasz. Aplikacja wysyła na nasz serwer twój punkt startowy oraz metę, jeśli została wybrana, a serwer wybiera miejsca w okolicy. Co trafia dalej, opisujemy niżej w części „Przewodnik”.
+
+Podczas spaceru, gdy opowieści włączają się same, Tellura używa twojej lokalizacji także przy wygaszonym ekranie, aby włączyć opowieść, gdy dojdziesz do przystanku. Jeśli zezwolisz na powiadomienia, przez cały ten czas widać powiadomienie. Dzieje się to na twoim telefonie i kończy się, gdy opuścisz spacer, zakończysz go lub wyłączysz tę funkcję na karcie spaceru.
+
+Aplikacja zapamiętuje na twoim telefonie ostatnie z naszych miast, w którym cię wykryła, i czas pobytu. Zapisuje tylko miasto, a nie twoją pozycję, i nigdzie tego nie wysyła. Jeśli włączysz przypomnienia o spacerach, na tej podstawie aplikacja decyduje, czy przypomnieć ci o oglądanym spacerze: tylko wtedy, gdy w ciągu ostatnich 36 godzin twój telefon był w tym mieście. Przypomnienia możesz wyłączyć w ustawieniach aplikacji lub przyciskiem w samym przypomnieniu.
 
 Nie przechowujemy twojej pozycji. Lokalizacja jest dobrowolna: jeśli na nią nie pozwolisz, aplikacja nadal działa, tylko bez punktu „jesteś tutaj” i bez wskazówek dojścia z miejsca, w którym stoisz.
 

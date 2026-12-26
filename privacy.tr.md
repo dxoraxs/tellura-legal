@@ -8,7 +8,7 @@ title: Tellura Gizlilik Politikası
 
 *Bu bir çeviridir. [İngilizce sürümden](privacy) farklı olması durumunda İngilizce sürüm geçerlidir.*
 
-Son güncelleme: 25 Aralık 2026
+Son güncelleme: 27 Aralık 2026
 
 ## Biz kimiz
 
@@ -40,6 +40,10 @@ Konumunuz telefondan iki durumda çıkar:
 
 - **Yürüme rotası**: bir yere, bir yürüyüşün durakları üzerinden veya navigatörde. Uygulama mevcut konumunuzu ve rotanın noktalarını sunucumuza gönderir; sunucu da Mapbox'tan yürüme rotasını ister ve size iletir.
 - **Rehber**: ona bir şey sorduğunuzda. Uygulama başlangıç noktanızı ve seçtiyseniz bitiş noktanızı sunucumuza gönderir; sunucu çevresindeki yerleri seçer. Bundan sonra nelerin iletildiği aşağıda, "Rehber" bölümünde anlatılıyor.
+
+Bir yürüyüş sırasında hikâyeler kendiliğinden başlıyorsa Tellura, durağa vardığınızda hikâyeyi başlatmak için konumunuzu ekran kapalıyken de kullanır. Bildirimlere izin verirseniz bu süre boyunca bir bildirim görünür. Bu işlem telefonunuzda gerçekleşir ve yürüyüşten çıktığınızda, yürüyüşü bitirdiğinizde veya bu özelliği yürüyüş kartında kapattığınızda durur.
+
+Uygulama, şehirlerimizden en son hangisinde ve ne zaman bulunduğunuzu telefonunuzda hatırlar. Yalnızca şehri saklar, konumunuzu saklamaz ve bu bilgiyi hiçbir yere göndermez. Yürüyüş hatırlatıcılarını açarsanız uygulama, baktığınız bir yürüyüşü hatırlatıp hatırlatmayacağına buna göre karar verir: yalnızca son 36 saat içinde o şehirde bulunduysanız hatırlatır. Hatırlatıcıları uygulama ayarlarından veya hatırlatıcının içindeki düğmeyle kapatabilirsiniz.
 
 Konumunuzu saklamayız. Konum isteğe bağlıdır: izin vermezseniz uygulama yine çalışır, yalnızca "buradasınız" noktası ve bulunduğunuz yerden yol tarifi olmaz.
 
