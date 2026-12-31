@@ -36,6 +36,8 @@ The app also clears this data on your phone. Downloaded walks stay on the phone 
 
 ## What is kept
 
+We keep usage summaries for days when we have already deleted individual events. These summaries contain no account or session IDs.
+
 Crash reports, which do not contain your account id, stay with Sentry until they expire, up to 90 days.
 
 See also the [privacy policy](privacy).

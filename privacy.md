@@ -6,7 +6,7 @@ title: Tellura Privacy Policy
 
 # Tellura Privacy Policy
 
-Last updated: December 27, 2026
+Last updated: December 31, 2026
 
 ## Who we are
 
@@ -77,7 +77,9 @@ The app records what happens in it so we can see what works: for example, that t
 
 On the first launch after installing from Google Play, the app also reads the install link once and records the campaign tags in it, if there are any: the source (`utm_source`), the campaign (`utm_campaign`) and the city the link was made for. They tell us which link or video brought people to the app. Nothing else from the link is kept.
 
-These events never contain your email, your name, your location, anything you said, or what you typed. They are stored on our server and deleted with your account.
+These events never contain your email, your name, your location, anything you said, or what you typed. Our server keeps events for today and the previous 90 full days in UTC. Once a day we summarize older events and delete the individual records. The summaries contain no account or session IDs.
+
+We mark your account once we have counted your first launch so we do not count you as a new user again. While part of a session is still within the 90-day window, we temporarily record which actions in that session we have already counted. Deleting your account removes these markers and the remaining events. We keep the overall summaries.
 
 ### Crash reports
 
@@ -133,7 +135,7 @@ The first screen of the app says this, and tapping **Continue** there after you 
 
 ## How long we keep data
 
-We keep your account and everything linked to it until you delete the account. Crash reports are kept by Sentry for up to 90 days. The counters of the guide's daily limit are kept for a few days. The record of a refunded purchase is kept as long as it is needed to stop that purchase from being used again.
+We keep your account data until you delete the account. The retention period for events is described under Usage statistics. Crash reports are kept by Sentry for up to 90 days. The counters of the guide's daily limit are kept for a few days. The record of a refunded purchase is kept as long as it is needed to stop that purchase from being used again.
 
 ## Deleting your account
 
