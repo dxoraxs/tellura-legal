@@ -38,6 +38,8 @@ Die App löscht diese Daten auch auf deinem Handy. Heruntergeladene Spaziergäng
 
 ## Was gespeichert bleibt
 
+Wenn wir die einzelnen Ereignisse eines Tages gelöscht haben, bleibt die Zusammenfassung der Nutzungsstatistiken für diesen Tag erhalten. Sie enthält keine Konto- oder Sitzungs-IDs.
+
 Absturzberichte, die deine Konto-ID nicht enthalten, bleiben bei Sentry, bis ihre Speicherfrist abläuft, höchstens 90 Tage.
 
 Siehe auch die [Datenschutzerklärung](privacy.de).

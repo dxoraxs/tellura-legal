@@ -38,6 +38,8 @@ Aplikacja usuwa też te dane z twojego telefonu. Pobrane spacery zostają w tele
 
 ## Co zostaje zachowane
 
+Zachowujemy zbiorcze podsumowania korzystania z aplikacji za dni, za które usunęliśmy już wpisy o poszczególnych zdarzeniach. Podsumowania nie zawierają identyfikatorów kont ani sesji.
+
 Raporty o awariach, które nie zawierają identyfikatora twojego konta, pozostają w Sentry do czasu wygaśnięcia, do 90 dni.
 
 Zobacz też [politykę prywatności](privacy.pl).

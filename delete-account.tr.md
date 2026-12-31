@@ -38,6 +38,8 @@ Uygulama bu verileri telefonunuzdan da temizler. İndirilen yürüyüşler, uygu
 
 ## Neler saklanır
 
+Bir güne ait olay kayıtlarını sildikten sonra o günün kullanım özetini saklarız. Bu özetlerde hesap veya oturum kimlikleri bulunmaz.
+
 Hesap kimliğinizi içermeyen çökme raporları, süreleri dolana kadar, en fazla 90 gün Sentry'de kalır.
 
 Ayrıca [gizlilik politikasına](privacy.tr) bakın.

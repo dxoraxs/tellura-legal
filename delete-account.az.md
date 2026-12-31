@@ -38,6 +38,8 @@ Tətbiq bu məlumatları telefonunuzdan da təmizləyir. Endirilmiş gəzintilə
 
 ## Nə saxlanılır
 
+Bir günə aid ayrı-ayrı hadisə qeydlərini sildikdən sonra həmin günün istifadə statistikasının xülasəsini saxlayırıq. Bu xülasələrdə hesab və sessiya identifikatorları olmur.
+
 Hesab identifikatorunuzu ehtiva etməyən nasazlıq hesabatları müddəti bitənə qədər, ən çoxu 90 gün Sentry-də qalır.
 
 [Məxfilik siyasətinə](privacy.az) də baxın.

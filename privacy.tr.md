@@ -8,7 +8,7 @@ title: Tellura Gizlilik Politikası
 
 *Bu bir çeviridir. [İngilizce sürümden](privacy) farklı olması durumunda İngilizce sürüm geçerlidir.*
 
-Son güncelleme: 27 Aralık 2026
+Son güncelleme: 31 Aralık 2026
 
 ## Biz kimiz
 
@@ -79,7 +79,9 @@ Uygulama, neyin işe yaradığını görebilmemiz için içinde olup bitenleri k
 
 Google Play'den yükledikten sonraki ilk açılışta uygulama, yükleme bağlantısını da bir kez okur ve varsa içindeki kampanya etiketlerini kaydeder: kaynak (`utm_source`), kampanya (`utm_campaign`) ve bağlantının hangi şehir için oluşturulduğu. Bunlar insanları uygulamaya hangi bağlantının veya videonun getirdiğini gösterir. Bağlantıdaki diğer hiçbir bilgi saklanmaz.
 
-Bu olaylar e-postanızı, adınızı, konumunuzu, söylediğiniz hiçbir şeyi veya yazdıklarınızı asla içermez. Sunucumuzda saklanır ve hesabınızla birlikte silinir.
+Bu olaylar e-postanızı, adınızı, konumunuzu, söylediğiniz hiçbir şeyi veya yazdıklarınızı asla içermez. Sunucumuzda UTC'ye göre bugüne ve önceki 90 tam güne ait olayları saklarız. Günde bir kez daha eski günlere ait olayları özetler ve tek tek olay kayıtlarını sileriz. Bu özetlerde hesap veya oturum kimlikleri bulunmaz.
+
+Sizi iki kez yeni kullanıcı olarak saymamak için ilk açılışın istatistiklere dahil edildiğini hesabınızda işaretleriz. Bir oturumun bir kısmı hâlâ son 90 gün içindeyse o oturumdaki hangi işlemlerin hesaba katıldığını geçici olarak kaydederiz. Hesabınızı sildiğinizde bu işaretleri ve kalan olay kayıtlarını sileriz. Genel özetleri saklarız.
 
 ### Çökme raporları
 
@@ -135,7 +137,7 @@ Uygulamanın ilk ekranı bunu belirtir ve orada bir dil seçtikten sonra **Devam
 
 ## Verileri ne kadar süre saklarız
 
-Hesabınızı ve ona bağlı her şeyi, siz hesabı silene kadar saklarız. Çökme raporları Sentry tarafından en fazla 90 gün saklanır. Rehberin günlük sınırına ait sayaçlar birkaç gün tutulur. İade edilen bir satın alımın kaydı, o satın alımın yeniden kullanılmasını önlemek için gerektiği sürece saklanır.
+Hesap verilerinizi siz hesabınızı silene kadar saklarız. Olayların ne kadar süre saklandığı "Kullanım istatistikleri" bölümünde açıklanır. Çökme raporları Sentry tarafından en fazla 90 gün saklanır. Rehberin günlük sınırına ait sayaçlar birkaç gün tutulur. İade edilen bir satın alımın kaydı, o satın alımın yeniden kullanılmasını önlemek için gerektiği sürece saklanır.
 
 ## Hesabınızı silme
 

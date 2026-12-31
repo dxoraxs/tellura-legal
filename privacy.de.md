@@ -8,7 +8,7 @@ title: Datenschutzerklärung von Tellura
 
 *Dies ist eine Übersetzung. Weicht sie von der [englischen Fassung](privacy) ab, gilt die englische Fassung.*
 
-Zuletzt aktualisiert: 27. Dezember 2026
+Zuletzt aktualisiert: 31. Dezember 2026
 
 ## Wer wir sind
 
@@ -79,7 +79,9 @@ Die App zeichnet auf, was in ihr passiert, damit wir sehen, was funktioniert: zu
 
 Beim ersten Start nach der Installation über Google Play liest die App außerdem einmal den Installationslink aus und erfasst die darin enthaltenen Kampagnen-Tags, falls vorhanden: die Quelle (`utm_source`), die Kampagne (`utm_campaign`) und die Stadt, für die der Link erstellt wurde. Sie zeigen uns, welcher Link oder welches Video Menschen zur App gebracht hat. Sonst wird nichts aus dem Link gespeichert.
 
-Diese Ereignisse enthalten niemals deine E-Mail-Adresse, deinen Namen, deinen Standort, etwas, das du gesagt hast, oder etwas, das du eingegeben hast. Sie werden auf unserem Server gespeichert und zusammen mit deinem Konto gelöscht.
+Diese Ereignisse enthalten niemals deine E-Mail-Adresse, deinen Namen, deinen Standort, etwas, das du gesagt hast, oder etwas, das du eingegeben hast. Auf unserem Server speichern wir die Ereignisse des laufenden Tages und der 90 vorangegangenen vollen Tage. Maßgeblich ist die koordinierte Weltzeit (UTC). Einmal täglich fassen wir ältere Ereignisse nach Tagen zusammen und löschen die einzelnen Einträge. Die Zusammenfassungen enthalten keine Konto- oder Sitzungs-IDs.
+
+Sobald wir deinen ersten App-Start gezählt haben, vermerken wir das in deinem Konto. So zählen wir dich nur einmal als neuen Nutzer. Solange ein Teil einer Sitzung noch in die letzten 90 Tage fällt, halten wir vorübergehend fest, welche Aktionen wir in dieser Sitzung bereits gezählt haben. Wenn du dein Konto löschst, löschen wir diese Vermerke und die übrigen Ereignisse. Die Zusammenfassungen bleiben erhalten.
 
 ### Absturzberichte
 
@@ -135,7 +137,7 @@ Der erste Bildschirm der App sagt das, und wenn du dort nach der Wahl einer Spra
 
 ## Wie lange wir Daten speichern
 
-Wir speichern dein Konto und alles, was damit verknüpft ist, bis du das Konto löschst. Absturzberichte werden von Sentry bis zu 90 Tage lang gespeichert. Die Zähler für das Tageslimit des Guides werden einige Tage lang gespeichert. Der Eintrag über einen erstatteten Kauf wird so lange aufbewahrt, wie er nötig ist, um zu verhindern, dass dieser Kauf erneut verwendet wird.
+Wir speichern deine Kontodaten, bis du dein Konto löschst. Wie lange wir Ereignisse speichern, steht im Abschnitt „Nutzungsstatistiken“. Absturzberichte werden von Sentry bis zu 90 Tage lang gespeichert. Die Zähler für das Tageslimit des Guides werden einige Tage lang gespeichert. Der Eintrag über einen erstatteten Kauf wird so lange aufbewahrt, wie er nötig ist, um zu verhindern, dass dieser Kauf erneut verwendet wird.
 
 ## Dein Konto löschen
 

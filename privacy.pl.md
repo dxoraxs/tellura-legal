@@ -8,7 +8,7 @@ title: Polityka prywatności Tellura
 
 *To jest tłumaczenie. Jeśli różni się od [wersji angielskiej](privacy), obowiązuje wersja angielska.*
 
-Ostatnia aktualizacja: 27 grudnia 2026 r.
+Ostatnia aktualizacja: 31 grudnia 2026 r.
 
 ## Kim jesteśmy
 
@@ -79,7 +79,9 @@ Aplikacja zapisuje, co się w niej dzieje, żebyśmy widzieli, co działa: na pr
 
 Przy pierwszym uruchomieniu po instalacji z Google Play aplikacja odczytuje też raz link instalacyjny i zapisuje zawarte w nim znaczniki kampanii, jeśli takie są: źródło (`utm_source`), kampanię (`utm_campaign`) i miasto, dla którego przygotowano link. Dzięki nim wiemy, który link lub film sprowadził ludzi do aplikacji. Nic więcej z linku nie jest przechowywane.
 
-Te zdarzenia nigdy nie zawierają twojego adresu e-mail, imienia i nazwiska, lokalizacji, niczego, co zostało przez ciebie powiedziane lub wpisane. Są przechowywane na naszym serwerze i usuwane razem z twoim kontem.
+Te zdarzenia nigdy nie zawierają twojego adresu e-mail, imienia i nazwiska, lokalizacji, niczego, co zostało przez ciebie powiedziane lub wpisane. Na serwerze przechowujemy zdarzenia z bieżącego dnia i 90 poprzednich pełnych dni według czasu UTC. Raz dziennie podsumowujemy wcześniejsze zdarzenia i usuwamy poszczególne wpisy. Podsumowania nie zawierają identyfikatorów kont ani sesji.
+
+Gdy uwzględnimy w statystykach pierwsze uruchomienie aplikacji, zaznaczamy to na twoim koncie, żeby ponownie nie zaliczyć cię do nowych użytkowników. Dopóki choć część sesji przypada na ostatnie 90 dni, tymczasowo zaznaczamy, które działania w tej sesji już uwzględniliśmy. Kiedy usuwasz konto, usuwamy te oznaczenia i pozostałe wpisy o zdarzeniach. Zachowujemy zbiorcze podsumowania.
 
 ### Raporty o awariach
 
@@ -135,7 +137,7 @@ Informuje o tym pierwszy ekran aplikacji, a stuknięcie **Dalej** po wybraniu j�
 
 ## Jak długo przechowujemy dane
 
-Przechowujemy twoje konto i wszystko, co jest z nim powiązane, dopóki go nie usuniesz. Sentry przechowuje raporty o awariach do 90 dni. Liczniki dziennego limitu przewodnika są przechowywane przez kilka dni. Zapis o zwróconym zakupie jest przechowywany tak długo, jak to potrzebne, aby nie można było ponownie użyć tego zakupu.
+Przechowujemy dane twojego konta, dopóki go nie usuniesz. Okres przechowywania zdarzeń opisaliśmy w sekcji „Statystyki użytkowania”. Sentry przechowuje raporty o awariach do 90 dni. Liczniki dziennego limitu przewodnika są przechowywane przez kilka dni. Zapis o zwróconym zakupie jest przechowywany tak długo, jak to potrzebne, aby nie można było ponownie użyć tego zakupu.
 
 ## Usuwanie konta
 

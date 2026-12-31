@@ -8,7 +8,7 @@ title: Tellura Məxfilik Siyasəti
 
 *Bu, tərcümədir. [İngiliscə versiyadan](privacy) fərqlənərsə, ingiliscə versiya qüvvədədir.*
 
-Son yenilənmə: 27 dekabr 2026
+Son yenilənmə: 31 dekabr 2026
 
 ## Biz kimik
 
@@ -79,7 +79,9 @@ Tətbiq nəyin işlədiyini görə bilməyimiz üçün onda baş verənləri qey
 
 Google Play-dən quraşdırdıqdan sonra ilk açılışda tətbiq quraşdırma keçidini də bir dəfə oxuyur və orada kampaniya etiketləri varsa, qeyd edir: mənbəni (`utm_source`), kampaniyanı (`utm_campaign`) və keçidin hansı şəhər üçün yaradıldığını. Onlar insanları tətbiqə hansı keçidin və ya videonun gətirdiyini göstərir. Keçiddəki başqa heç bir məlumat saxlanılmır.
 
-Bu hadisələrdə heç vaxt e-poçtunuz, adınız, yerləşdiyiniz yer, dediyiniz hər hansı söz və ya yazdığınız mətn olmur. Onlar serverimizdə saxlanılır və hesabınızla birlikdə silinir.
+Bu hadisələrdə heç vaxt e-poçtunuz, adınız, yerləşdiyiniz yer, dediyiniz hər hansı söz və ya yazdığınız mətn olmur. Serverimizdə UTC vaxtı ilə bu günə və əvvəlki 90 tam günə aid hadisələr saxlanılır. Gündə bir dəfə daha əvvəlki günlərə aid hadisələri ümumiləşdirir və ayrı-ayrı hadisə qeydlərini silirik. Bu xülasələrdə hesab və sessiya identifikatorları olmur.
+
+Sizi yeni istifadəçi kimi iki dəfə saymamaq üçün tətbiqin ilk açılışının artıq statistikaya daxil edildiyini hesabınızda qeyd edirik. Sessiyanın bir hissəsi hələ də son 90 günə düşürsə, həmin sessiyada hansı əməliyyatların artıq nəzərə alındığını müvəqqəti olaraq qeyd edirik. Hesabınızı siləndə bu qeydləri və qalan hadisələri də silirik. Ümumi xülasələr saxlanılır.
 
 ### Nasazlıq hesabatları
 
@@ -135,7 +137,7 @@ Tətbiqin ilk ekranında bu deyilir və orada dil seçdikdən sonra **Davam et**
 
 ## Məlumatları nə qədər saxlayırıq
 
-Hesabınızı və ona bağlı hər şeyi siz hesabı silənə qədər saxlayırıq. Nasazlıq hesabatları Sentry tərəfindən 90 günədək saxlanılır. Bələdçinin gündəlik limit sayğacları bir neçə gün saxlanılır. Pulu qaytarılmış alışın qeydi həmin alışın yenidən istifadə olunmasının qarşısını almaq üçün nə qədər lazımdırsa, o qədər saxlanılır.
+Hesab məlumatlarınızı siz hesabınızı silənə qədər saxlayırıq. Hadisələrin saxlanma müddəti "İstifadə statistikası" bölməsində göstərilib. Nasazlıq hesabatları Sentry tərəfindən 90 günədək saxlanılır. Bələdçinin gündəlik limit sayğacları bir neçə gün saxlanılır. Pulu qaytarılmış alışın qeydi həmin alışın yenidən istifadə olunmasının qarşısını almaq üçün nə qədər lazımdırsa, o qədər saxlanılır.
 
 ## Hesabınızı silmək
 
